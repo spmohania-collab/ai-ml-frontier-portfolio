@@ -1,0 +1,82 @@
+{
+  "config": "{\"version\": \"5.53\", \"themeCollection\": {\"baseTheme\": {\"name\": \"CY24SU06\", \"version\": \"5.53\", \"type\": 2}}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Executive Overview",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720,
+      "name": "ReportSectionExecutiveOverview",
+      "visualContainers": [
+        {
+          "x": 20,
+          "y": 90,
+          "z": 1,
+          "width": 220,
+          "height": 120,
+          "config": "{\"name\": \"kpi_rev\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 90, \"z\": 1, \"width\": 220, \"height\": 120, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_orders.Total Revenue\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"fact_orders.Total Revenue\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Total Revenue'\"}}}}}]}}}"
+        },
+        {
+          "x": 255,
+          "y": 90,
+          "z": 2,
+          "width": 220,
+          "height": 120,
+          "config": "{\"name\": \"kpi_prof\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 255, \"y\": 90, \"z\": 2, \"width\": 220, \"height\": 120, \"tabOrder\": 2}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_orders.Total Profit\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Total Profit\"}, \"Name\": \"fact_orders.Total Profit\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Total Profit'\"}}}}}]}}}"
+        },
+        {
+          "x": 490,
+          "y": 90,
+          "z": 3,
+          "width": 200,
+          "height": 120,
+          "config": "{\"name\": \"kpi_mgn\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 490, \"y\": 90, \"z\": 3, \"width\": 200, \"height\": 120, \"tabOrder\": 3}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_orders.Profit Margin %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Profit Margin %\"}, \"Name\": \"fact_orders.Profit Margin %\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Profit Margin %'\"}}}}}]}}}"
+        },
+        {
+          "x": 705,
+          "y": 90,
+          "z": 4,
+          "width": 200,
+          "height": 120,
+          "config": "{\"name\": \"kpi_ord\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 705, \"y\": 90, \"z\": 4, \"width\": 200, \"height\": 120, \"tabOrder\": 4}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fact_orders.Completed Orders\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Completed Orders\"}, \"Name\": \"fact_orders.Completed Orders\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Completed Orders'\"}}}}}]}}}"
+        },
+        {
+          "x": 20,
+          "y": 230,
+          "z": 5,
+          "width": 610,
+          "height": 460,
+          "config": "{\"name\": \"monthly_revenue_line\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 230, \"z\": 5, \"width\": 610, \"height\": 460, \"tabOrder\": 5}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"dim_calendar.Month_Name\", \"active\": true}], \"Y\": [{\"queryRef\": \"fact_orders.Total Revenue\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"c\", \"Entity\": \"dim_calendar\", \"Type\": 0}, {\"Name\": \"f\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"c\"}}, \"Property\": \"Month_Name\"}, \"Name\": \"dim_calendar.Month_Name\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Total Revenue\"}, \"Name\": \"fact_orders.Total Revenue\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Monthly Revenue Trend'\"}}}}}]}}}"
+        },
+        {
+          "x": 650,
+          "y": 230,
+          "z": 6,
+          "width": 610,
+          "height": 460,
+          "config": "{\"name\": \"profit_by_category_bar\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 650, \"y\": 230, \"z\": 6, \"width\": 610, \"height\": 460, \"tabOrder\": 6}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"fact_orders.category\", \"active\": true}], \"Y\": [{\"queryRef\": \"fact_orders.Total Profit\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fact_orders\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"category\"}, \"Name\": \"fact_orders.category\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Total Profit\"}, \"Name\": \"fact_orders.Total Profit\"}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Profit by Category'\"}}}}}]}}}"
+        },
+        {
+          "x": 920,
+          "y": 20,
+          "z": 7,
+          "width": 165,
+          "height": 190,
+          "config": "{\"name\": \"slicer_channel\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 920, \"y\": 20, \"z\": 7, \"width\": 165, \"height\": 190, \"tabOrder\": 7}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_customers.channel\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"dim_customers\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"channel\"}, \"Name\": \"dim_customers.channel\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Basic'\"}}}}}]}, \"vcObjects\": {\"header\": [{\"properties\": {\"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Channel'\"}}}}}]}}}"
+        },
+        {
+          "x": 1095,
+          "y": 20,
+          "z": 8,
+          "width": 165,
+          "height": 190,
+          "config": "{\"name\": \"slicer_segment\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1095, \"y\": 20, \"z\": 8, \"width\": 165, \"height\": 190, \"tabOrder\": 8}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"dim_customers.segment\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"dim_customers\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"segment\"}, \"Name\": \"dim_customers.segment\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Basic'\"}}}}}]}, \"vcObjects\": {\"header\": [{\"properties\": {\"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Segment'\"}}}}}]}}}"
+        }
+      ],
+      "width": 1280
+    }
+  ]
+}

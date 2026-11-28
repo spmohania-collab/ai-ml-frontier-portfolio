@@ -1,0 +1,251 @@
+{
+  "name": "Executive_Sales_Dashboard",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "fact_orders",
+        "columns": [
+          {
+            "name": "order_id",
+            "dataType": "int64",
+            "sourceColumn": "order_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "customer_id",
+            "dataType": "int64",
+            "sourceColumn": "customer_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "order_date",
+            "dataType": "dateTime",
+            "formatString": "Short Date",
+            "sourceColumn": "order_date"
+          },
+          {
+            "name": "category",
+            "dataType": "string",
+            "sourceColumn": "category"
+          },
+          {
+            "name": "status",
+            "dataType": "string",
+            "sourceColumn": "status"
+          },
+          {
+            "name": "revenue",
+            "dataType": "double",
+            "formatString": "\\$#,0.00",
+            "sourceColumn": "revenue"
+          },
+          {
+            "name": "discount",
+            "dataType": "double",
+            "formatString": "0.0%",
+            "sourceColumn": "discount"
+          },
+          {
+            "name": "profit",
+            "dataType": "double",
+            "formatString": "\\$#,0.00",
+            "sourceColumn": "profit"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Revenue",
+            "expression": "CALCULATE(SUM(fact_orders[revenue]), fact_orders[status] = \"Completed\")",
+            "formatString": "\\$#,0"
+          },
+          {
+            "name": "Total Profit",
+            "expression": "CALCULATE(SUM(fact_orders[profit]), fact_orders[status] = \"Completed\")",
+            "formatString": "\\$#,0"
+          },
+          {
+            "name": "Profit Margin %",
+            "expression": "DIVIDE([Total Profit], [Total Revenue], 0)",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Completed Orders",
+            "expression": "CALCULATE(DISTINCTCOUNT(fact_orders[order_id]), fact_orders[status] = \"Completed\")",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Average Order Value",
+            "expression": "DIVIDE([Total Revenue], [Completed Orders], 0)",
+            "formatString": "\\$#,0.00"
+          },
+          {
+            "name": "MoM Revenue Growth %",
+            "expression": "VAR CurrentMonthRev = [Total Revenue]\nVAR PrevMonthRev = CALCULATE([Total Revenue], DATEADD(dim_calendar[date], -1, MONTH))\nRETURN DIVIDE(CurrentMonthRev - PrevMonthRev, PrevMonthRev, BLANK())",
+            "formatString": "0.0%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "fact_orders",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\Users\\Shakti\\.gemini\\antigravity\\scratch\\biz_sql_analytics_studio\\bi_export\\fact_orders.csv\"),[Delimiter=\",\", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"order_id\", Int64.Type}, {\"customer_id\", Int64.Type}, {\"order_date\", type date}, {\"category\", type text}, {\"status\", type text}, {\"revenue\", type number}, {\"discount\", type number}, {\"profit\", type number}})",
+                "in",
+                "    #\"Changed Type\""
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_customers",
+        "columns": [
+          {
+            "name": "customer_id",
+            "dataType": "int64",
+            "isKey": true,
+            "sourceColumn": "customer_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "signup_date",
+            "dataType": "dateTime",
+            "formatString": "Short Date",
+            "sourceColumn": "signup_date"
+          },
+          {
+            "name": "city",
+            "dataType": "string",
+            "sourceColumn": "city"
+          },
+          {
+            "name": "channel",
+            "dataType": "string",
+            "sourceColumn": "channel"
+          },
+          {
+            "name": "segment",
+            "dataType": "string",
+            "sourceColumn": "segment"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_customers",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\Users\\Shakti\\.gemini\\antigravity\\scratch\\biz_sql_analytics_studio\\bi_export\\dim_customers.csv\"),[Delimiter=\",\", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"customer_id\", Int64.Type}, {\"signup_date\", type date}, {\"city\", type text}, {\"channel\", type text}, {\"segment\", type text}})",
+                "in",
+                "    #\"Changed Type\""
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "dim_calendar",
+        "dataCategory": "Time",
+        "columns": [
+          {
+            "name": "date",
+            "dataType": "dateTime",
+            "isKey": true,
+            "formatString": "Short Date",
+            "sourceColumn": "date"
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "sourceColumn": "Year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Quarter",
+            "dataType": "string",
+            "sourceColumn": "Quarter"
+          },
+          {
+            "name": "Month_Number",
+            "dataType": "int64",
+            "sourceColumn": "Month_Number",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Month_Name",
+            "dataType": "string",
+            "sortByColumn": "Month_Number",
+            "sourceColumn": "Month_Name"
+          },
+          {
+            "name": "Day_Of_Week",
+            "dataType": "string",
+            "sourceColumn": "Day_Of_Week"
+          },
+          {
+            "name": "Day_Of_Week_Number",
+            "dataType": "int64",
+            "sourceColumn": "Day_Of_Week_Number",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Is_Weekend",
+            "dataType": "boolean",
+            "sourceColumn": "Is_Weekend"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "dim_calendar",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"C:\\Users\\Shakti\\.gemini\\antigravity\\scratch\\biz_sql_analytics_studio\\bi_export\\dim_calendar.csv\"),[Delimiter=\",\", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"date\", type date}, {\"Year\", Int64.Type}, {\"Quarter\", type text}, {\"Month_Number\", Int64.Type}, {\"Month_Name\", type text}, {\"Day_Of_Week\", type text}, {\"Day_Of_Week_Number\", Int64.Type}, {\"Is_Weekend\", type logical}})",
+                "in",
+                "    #\"Changed Type\""
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "rel_fact_orders_dim_customers",
+        "fromTable": "fact_orders",
+        "fromColumn": "customer_id",
+        "toTable": "dim_customers",
+        "toColumn": "customer_id",
+        "crossFilteringBehavior": "oneDirection"
+      },
+      {
+        "name": "rel_fact_orders_dim_calendar",
+        "fromTable": "fact_orders",
+        "fromColumn": "order_date",
+        "toTable": "dim_calendar",
+        "toColumn": "date",
+        "crossFilteringBehavior": "oneDirection"
+      }
+    ]
+  }
+}

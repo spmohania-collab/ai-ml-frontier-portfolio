@@ -1,0 +1,25 @@
+services:
+  mlops-api:
+    build: .
+    container_name: mlops_hybrid_api
+    ports:
+      - "8000:8000"
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+    volumes:
+      - ./mlops_telemetry.db:/app/mlops_telemetry.db
+    restart: unless-stopped
+
+  mlops-dashboard:
+    build: .
+    container_name: mlops_observability_ui
+    command: ["streamlit", "run", "app.py", "--server.port", "8529", "--server.address", "0.0.0.0"]
+    ports:
+      - "8529:8529"
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+    volumes:
+      - ./mlops_telemetry.db:/app/mlops_telemetry.db
+    depends_on:
+      - mlops-api
+    restart: unless-stopped

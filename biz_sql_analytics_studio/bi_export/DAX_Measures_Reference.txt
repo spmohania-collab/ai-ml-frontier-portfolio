@@ -1,0 +1,62 @@
+================================================================================
+POWER BI EXECUTIVE DASHBOARD — DAX MEASURES & STAR SCHEMA REFERENCE
+================================================================================
+
+1. STAR SCHEMA RELATIONSHIPS (Model View)
+--------------------------------------------------------------------------------
+Create the following two 1-to-Many (1:*) relationships with Single cross-filter
+direction:
+
+  1) dim_customers[customer_id]  (1) ---> (*)  fact_orders[customer_id]
+     - Cardinality: One-to-Many (1:*)
+     - Cross-filter direction: Single
+
+  2) dim_calendar[date]          (1) ---> (*)  fact_orders[order_date]
+     - Cardinality: One-to-Many (1:*)
+     - Cross-filter direction: Single
+     - Tip: Mark `dim_calendar` as Date Table (Date column = `date`).
+     - Tip: Select `dim_calendar[Month_Name]` -> Column tools -> Sort by column -> `Month_Number`.
+
+
+2. EXACT 6 DAX MEASURES (Create in `fact_orders` or a dedicated `_Measures` table)
+--------------------------------------------------------------------------------
+
+-- 1) Total Revenue (Completed Orders)
+Total Revenue =
+CALCULATE(
+    SUM(fact_orders[revenue]),
+    fact_orders[status] = "Completed"
+)
+
+-- 2) Total Profit (Completed Orders)
+Total Profit =
+CALCULATE(
+    SUM(fact_orders[profit]),
+    fact_orders[status] = "Completed"
+)
+
+-- 3) Profit Margin %
+Profit Margin % =
+DIVIDE([Total Profit], [Total Revenue], 0)
+
+-- 4) Completed Orders
+Completed Orders =
+CALCULATE(
+    DISTINCTCOUNT(fact_orders[order_id]),
+    fact_orders[status] = "Completed"
+)
+
+-- 5) Average Order Value
+Average Order Value =
+DIVIDE([Total Revenue], [Completed Orders], 0)
+
+-- 6) MoM Revenue Growth %
+MoM Revenue Growth % =
+VAR CurrentMonthRev = [Total Revenue]
+VAR PrevMonthRev =
+    CALCULATE(
+        [Total Revenue],
+        DATEADD(dim_calendar[date], -1, MONTH)
+    )
+RETURN
+    DIVIDE(CurrentMonthRev - PrevMonthRev, PrevMonthRev, BLANK())

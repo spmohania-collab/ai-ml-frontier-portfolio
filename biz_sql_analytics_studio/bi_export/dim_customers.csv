@@ -1,0 +1,2001 @@
+customer_id,signup_date,city,channel,segment
+1,2025-02-18,Mumbai,Email,Consumer
+2,2026-02-22,Delhi,Social Media,Consumer
+3,2025-12-20,Mumbai,Organic Search,SMB
+4,2025-08-25,Mumbai,Referral,Consumer
+5,2025-08-22,Hyderabad,Organic Search,Consumer
+6,2026-04-09,Delhi,Referral,Consumer
+7,2025-02-16,Kolkata,Social Media,SMB
+8,2026-01-12,Bengaluru,Organic Search,Consumer
+9,2025-04-19,Pune,Organic Search,SMB
+10,2025-02-20,Delhi,Referral,Consumer
+11,2025-10-12,Hyderabad,Paid Ads,Consumer
+12,2026-06-11,Hyderabad,Email,Consumer
+13,2026-02-02,Delhi,Referral,Consumer
+14,2026-02-16,Ahmedabad,Referral,SMB
+15,2026-01-23,Bengaluru,Paid Ads,Consumer
+16,2026-03-01,Mumbai,Referral,Consumer
+17,2025-10-05,Hyderabad,Direct,Consumer
+18,2025-03-11,Chennai,Organic Search,Consumer
+19,2026-03-30,Mumbai,Paid Ads,Consumer
+20,2025-09-01,Delhi,Organic Search,Consumer
+21,2025-09-28,Kolkata,Paid Ads,SMB
+22,2025-07-20,Pune,Referral,SMB
+23,2025-04-09,Ahmedabad,Paid Ads,SMB
+24,2026-05-16,Delhi,Social Media,Consumer
+25,2026-02-27,Hyderabad,Paid Ads,Consumer
+26,2025-12-14,Bengaluru,Organic Search,Consumer
+27,2025-08-06,Ahmedabad,Paid Ads,Consumer
+28,2026-03-21,Bengaluru,Email,Consumer
+29,2025-10-22,Pune,Social Media,Consumer
+30,2025-08-28,Delhi,Paid Ads,Consumer
+31,2025-09-01,Hyderabad,Referral,Consumer
+32,2025-05-03,Pune,Organic Search,SMB
+33,2025-02-19,Delhi,Organic Search,Consumer
+34,2025-10-27,Kolkata,Organic Search,Consumer
+35,2026-04-25,Delhi,Direct,Consumer
+36,2025-02-04,Hyderabad,Referral,Consumer
+37,2026-04-09,Bengaluru,Social Media,SMB
+38,2026-03-23,Delhi,Organic Search,Consumer
+39,2025-05-30,Delhi,Organic Search,SMB
+40,2025-12-08,Mumbai,Social Media,SMB
+41,2025-03-31,Mumbai,Paid Ads,Consumer
+42,2026-02-14,Hyderabad,Direct,Consumer
+43,2026-01-14,Hyderabad,Referral,Consumer
+44,2025-07-11,Hyderabad,Paid Ads,Consumer
+45,2025-02-06,Mumbai,Referral,Consumer
+46,2026-06-09,Bengaluru,Direct,Enterprise
+47,2025-08-29,Mumbai,Paid Ads,Consumer
+48,2026-04-28,Pune,Social Media,SMB
+49,2026-01-02,Chennai,Email,Consumer
+50,2026-02-25,Bengaluru,Organic Search,Enterprise
+51,2026-02-15,Hyderabad,Email,Consumer
+52,2025-04-16,Mumbai,Organic Search,Consumer
+53,2025-07-16,Bengaluru,Social Media,Consumer
+54,2025-09-10,Mumbai,Referral,Consumer
+55,2025-09-26,Bengaluru,Social Media,SMB
+56,2025-01-24,Hyderabad,Paid Ads,Consumer
+57,2025-10-23,Kolkata,Social Media,Consumer
+58,2025-03-25,Bengaluru,Organic Search,Consumer
+59,2026-02-06,Delhi,Organic Search,Consumer
+60,2026-01-04,Pune,Paid Ads,Consumer
+61,2026-05-14,Ahmedabad,Social Media,Consumer
+62,2026-02-07,Hyderabad,Paid Ads,Consumer
+63,2025-07-17,Bengaluru,Organic Search,Consumer
+64,2026-06-07,Hyderabad,Email,Consumer
+65,2025-08-10,Bengaluru,Paid Ads,Enterprise
+66,2025-06-25,Ahmedabad,Paid Ads,Consumer
+67,2026-05-04,Delhi,Paid Ads,Consumer
+68,2025-07-20,Pune,Organic Search,Consumer
+69,2025-02-11,Mumbai,Referral,Consumer
+70,2025-09-11,Delhi,Paid Ads,Consumer
+71,2026-03-06,Kolkata,Organic Search,Consumer
+72,2025-04-13,Hyderabad,Direct,Consumer
+73,2025-09-07,Delhi,Email,Consumer
+74,2025-03-12,Kolkata,Referral,Consumer
+75,2026-01-06,Chennai,Email,Enterprise
+76,2025-09-14,Bengaluru,Email,Consumer
+77,2025-06-28,Delhi,Paid Ads,Consumer
+78,2025-05-03,Delhi,Social Media,Consumer
+79,2025-11-01,Hyderabad,Social Media,Consumer
+80,2025-12-28,Bengaluru,Paid Ads,SMB
+81,2026-05-23,Bengaluru,Organic Search,Consumer
+82,2025-08-25,Kolkata,Organic Search,Consumer
+83,2025-03-28,Kolkata,Social Media,Consumer
+84,2026-03-26,Chennai,Referral,Consumer
+85,2025-12-07,Ahmedabad,Referral,Enterprise
+86,2026-01-14,Pune,Paid Ads,Consumer
+87,2025-02-22,Pune,Organic Search,SMB
+88,2025-06-18,Pune,Paid Ads,Consumer
+89,2026-02-19,Delhi,Social Media,Enterprise
+90,2026-03-26,Delhi,Email,Consumer
+91,2025-08-24,Bengaluru,Email,Consumer
+92,2026-03-11,Hyderabad,Email,SMB
+93,2026-03-31,Bengaluru,Email,Consumer
+94,2025-07-29,Bengaluru,Direct,Consumer
+95,2026-04-30,Hyderabad,Paid Ads,Enterprise
+96,2025-06-05,Delhi,Organic Search,Consumer
+97,2025-05-10,Bengaluru,Organic Search,SMB
+98,2026-01-04,Chennai,Paid Ads,Consumer
+99,2025-12-10,Chennai,Organic Search,SMB
+100,2025-03-17,Mumbai,Organic Search,SMB
+101,2026-03-26,Mumbai,Direct,Consumer
+102,2025-04-18,Bengaluru,Organic Search,Consumer
+103,2026-03-11,Chennai,Direct,Consumer
+104,2025-01-04,Chennai,Referral,Consumer
+105,2026-03-07,Mumbai,Social Media,SMB
+106,2026-03-01,Pune,Social Media,Consumer
+107,2026-02-26,Mumbai,Paid Ads,Consumer
+108,2025-12-26,Delhi,Social Media,Consumer
+109,2025-09-12,Ahmedabad,Organic Search,Consumer
+110,2026-01-16,Mumbai,Direct,SMB
+111,2025-05-30,Mumbai,Paid Ads,Consumer
+112,2026-02-26,Delhi,Organic Search,Consumer
+113,2025-10-28,Hyderabad,Referral,SMB
+114,2025-09-05,Kolkata,Social Media,Enterprise
+115,2025-10-01,Ahmedabad,Paid Ads,Consumer
+116,2025-11-04,Mumbai,Social Media,Enterprise
+117,2025-01-21,Mumbai,Organic Search,Consumer
+118,2025-03-17,Chennai,Social Media,SMB
+119,2025-05-13,Bengaluru,Paid Ads,Consumer
+120,2025-03-03,Kolkata,Paid Ads,Consumer
+121,2025-08-26,Hyderabad,Organic Search,Consumer
+122,2025-12-27,Mumbai,Paid Ads,Consumer
+123,2025-12-20,Chennai,Paid Ads,Consumer
+124,2025-09-12,Mumbai,Paid Ads,Consumer
+125,2026-04-07,Delhi,Organic Search,Consumer
+126,2025-11-02,Delhi,Organic Search,Consumer
+127,2025-02-12,Delhi,Social Media,Consumer
+128,2026-02-18,Pune,Organic Search,Consumer
+129,2025-11-07,Hyderabad,Referral,SMB
+130,2025-12-09,Ahmedabad,Direct,Enterprise
+131,2025-11-02,Ahmedabad,Paid Ads,Consumer
+132,2025-10-26,Delhi,Email,Consumer
+133,2025-02-18,Mumbai,Organic Search,Consumer
+134,2025-10-29,Pune,Organic Search,Consumer
+135,2026-03-06,Ahmedabad,Referral,SMB
+136,2025-06-14,Bengaluru,Referral,Consumer
+137,2025-11-22,Delhi,Email,Consumer
+138,2025-01-17,Delhi,Organic Search,Consumer
+139,2025-07-07,Mumbai,Referral,Consumer
+140,2025-08-24,Hyderabad,Paid Ads,SMB
+141,2026-06-15,Bengaluru,Paid Ads,Consumer
+142,2025-04-26,Chennai,Organic Search,Consumer
+143,2025-05-30,Chennai,Direct,Consumer
+144,2025-08-09,Chennai,Organic Search,Enterprise
+145,2026-06-21,Delhi,Email,Consumer
+146,2026-04-06,Bengaluru,Social Media,SMB
+147,2025-01-19,Pune,Referral,SMB
+148,2025-05-07,Chennai,Referral,Consumer
+149,2026-03-20,Delhi,Email,SMB
+150,2025-02-01,Kolkata,Organic Search,Consumer
+151,2026-04-08,Mumbai,Organic Search,Consumer
+152,2025-06-01,Kolkata,Social Media,Consumer
+153,2026-05-11,Mumbai,Paid Ads,Consumer
+154,2025-06-08,Mumbai,Organic Search,Consumer
+155,2025-08-23,Delhi,Organic Search,Consumer
+156,2025-12-24,Mumbai,Paid Ads,Consumer
+157,2025-03-10,Mumbai,Organic Search,Consumer
+158,2025-10-28,Mumbai,Organic Search,Consumer
+159,2025-09-30,Delhi,Email,Consumer
+160,2026-02-28,Pune,Paid Ads,Consumer
+161,2026-06-22,Mumbai,Direct,Enterprise
+162,2025-12-25,Hyderabad,Direct,Enterprise
+163,2025-08-09,Chennai,Organic Search,Consumer
+164,2025-08-08,Mumbai,Referral,Consumer
+165,2025-08-14,Mumbai,Social Media,Consumer
+166,2026-03-16,Chennai,Referral,SMB
+167,2025-06-23,Chennai,Organic Search,Consumer
+168,2025-04-01,Delhi,Organic Search,SMB
+169,2025-06-30,Chennai,Organic Search,Consumer
+170,2025-01-13,Mumbai,Social Media,Consumer
+171,2025-02-27,Delhi,Direct,SMB
+172,2025-02-18,Pune,Social Media,Consumer
+173,2026-02-21,Bengaluru,Referral,SMB
+174,2026-01-26,Pune,Direct,Consumer
+175,2026-01-12,Delhi,Social Media,Consumer
+176,2025-09-07,Pune,Organic Search,Consumer
+177,2026-01-23,Delhi,Email,Consumer
+178,2025-03-29,Bengaluru,Paid Ads,Consumer
+179,2026-05-02,Bengaluru,Organic Search,Consumer
+180,2025-09-28,Bengaluru,Social Media,Consumer
+181,2026-05-22,Pune,Direct,Consumer
+182,2025-03-24,Mumbai,Organic Search,Consumer
+183,2025-09-26,Mumbai,Paid Ads,Consumer
+184,2026-01-12,Mumbai,Organic Search,Consumer
+185,2025-09-25,Mumbai,Organic Search,Consumer
+186,2025-08-29,Chennai,Organic Search,SMB
+187,2025-03-31,Delhi,Referral,Consumer
+188,2025-07-25,Ahmedabad,Email,Consumer
+189,2025-05-09,Mumbai,Organic Search,SMB
+190,2025-06-12,Hyderabad,Paid Ads,Consumer
+191,2026-01-05,Delhi,Organic Search,Consumer
+192,2025-12-07,Delhi,Organic Search,SMB
+193,2025-11-24,Kolkata,Social Media,Consumer
+194,2025-07-15,Ahmedabad,Referral,Consumer
+195,2026-06-03,Kolkata,Social Media,SMB
+196,2025-02-17,Mumbai,Paid Ads,Enterprise
+197,2025-07-04,Bengaluru,Social Media,Consumer
+198,2025-03-05,Hyderabad,Organic Search,Consumer
+199,2025-07-03,Bengaluru,Organic Search,SMB
+200,2026-06-04,Pune,Direct,Consumer
+201,2025-07-17,Hyderabad,Referral,Consumer
+202,2026-05-06,Delhi,Direct,Consumer
+203,2025-09-25,Chennai,Email,Consumer
+204,2026-01-13,Pune,Social Media,Consumer
+205,2025-09-05,Mumbai,Direct,Consumer
+206,2025-05-24,Mumbai,Paid Ads,Consumer
+207,2026-02-17,Hyderabad,Organic Search,Consumer
+208,2026-06-08,Delhi,Organic Search,Enterprise
+209,2025-05-23,Bengaluru,Organic Search,Consumer
+210,2026-02-25,Delhi,Organic Search,Consumer
+211,2025-05-22,Pune,Paid Ads,Consumer
+212,2026-01-23,Chennai,Referral,Consumer
+213,2026-03-03,Hyderabad,Referral,Enterprise
+214,2025-08-31,Bengaluru,Social Media,SMB
+215,2026-02-02,Bengaluru,Organic Search,Consumer
+216,2025-05-28,Delhi,Referral,Consumer
+217,2025-02-12,Bengaluru,Paid Ads,Consumer
+218,2025-02-22,Hyderabad,Organic Search,Consumer
+219,2025-08-30,Hyderabad,Paid Ads,Consumer
+220,2026-05-03,Mumbai,Paid Ads,Consumer
+221,2025-03-10,Mumbai,Paid Ads,Consumer
+222,2025-09-04,Bengaluru,Email,Consumer
+223,2026-01-16,Kolkata,Referral,Consumer
+224,2025-04-20,Hyderabad,Referral,Consumer
+225,2026-01-25,Mumbai,Organic Search,Consumer
+226,2025-06-15,Kolkata,Referral,Consumer
+227,2026-03-13,Delhi,Social Media,Consumer
+228,2025-11-09,Delhi,Organic Search,Consumer
+229,2025-10-23,Kolkata,Social Media,Consumer
+230,2025-04-06,Mumbai,Paid Ads,Consumer
+231,2025-09-08,Bengaluru,Paid Ads,SMB
+232,2026-04-08,Hyderabad,Organic Search,SMB
+233,2025-01-11,Mumbai,Social Media,Consumer
+234,2026-02-14,Hyderabad,Organic Search,Consumer
+235,2025-09-24,Bengaluru,Organic Search,SMB
+236,2026-01-24,Mumbai,Organic Search,Consumer
+237,2025-12-25,Bengaluru,Direct,Consumer
+238,2025-08-22,Delhi,Paid Ads,Consumer
+239,2025-06-16,Mumbai,Paid Ads,Consumer
+240,2025-12-05,Mumbai,Paid Ads,Consumer
+241,2025-03-17,Chennai,Email,Consumer
+242,2025-11-12,Bengaluru,Social Media,Consumer
+243,2025-02-21,Bengaluru,Email,Consumer
+244,2025-12-17,Mumbai,Paid Ads,Consumer
+245,2025-12-06,Bengaluru,Organic Search,Consumer
+246,2025-02-15,Bengaluru,Social Media,Consumer
+247,2026-02-14,Hyderabad,Paid Ads,Consumer
+248,2025-08-13,Bengaluru,Referral,Consumer
+249,2026-03-01,Kolkata,Email,Consumer
+250,2025-01-23,Kolkata,Paid Ads,SMB
+251,2025-04-07,Mumbai,Direct,Consumer
+252,2025-09-24,Mumbai,Social Media,Consumer
+253,2025-04-12,Mumbai,Paid Ads,Consumer
+254,2025-06-28,Hyderabad,Paid Ads,SMB
+255,2025-12-23,Mumbai,Organic Search,SMB
+256,2025-03-20,Chennai,Referral,SMB
+257,2026-01-01,Pune,Organic Search,Consumer
+258,2025-02-25,Chennai,Paid Ads,Consumer
+259,2025-04-05,Delhi,Social Media,Consumer
+260,2025-11-14,Ahmedabad,Organic Search,Consumer
+261,2026-03-05,Mumbai,Organic Search,Consumer
+262,2025-04-03,Delhi,Referral,Consumer
+263,2025-06-11,Bengaluru,Organic Search,Consumer
+264,2026-05-15,Ahmedabad,Paid Ads,SMB
+265,2026-06-19,Hyderabad,Paid Ads,Consumer
+266,2025-11-10,Chennai,Organic Search,Consumer
+267,2025-08-30,Mumbai,Organic Search,Consumer
+268,2025-07-07,Ahmedabad,Referral,SMB
+269,2025-11-27,Delhi,Direct,SMB
+270,2025-11-16,Delhi,Organic Search,Consumer
+271,2025-06-09,Ahmedabad,Direct,Enterprise
+272,2025-01-13,Bengaluru,Social Media,SMB
+273,2025-03-23,Delhi,Social Media,SMB
+274,2026-06-02,Hyderabad,Referral,SMB
+275,2025-08-14,Mumbai,Referral,Consumer
+276,2025-09-18,Bengaluru,Email,SMB
+277,2025-09-10,Mumbai,Paid Ads,Consumer
+278,2026-02-27,Mumbai,Social Media,SMB
+279,2025-02-05,Chennai,Paid Ads,Consumer
+280,2025-02-14,Hyderabad,Organic Search,SMB
+281,2025-05-29,Bengaluru,Social Media,Enterprise
+282,2025-09-20,Delhi,Organic Search,Consumer
+283,2025-12-29,Delhi,Paid Ads,Enterprise
+284,2025-09-22,Hyderabad,Organic Search,Consumer
+285,2025-08-27,Kolkata,Organic Search,Consumer
+286,2026-05-22,Kolkata,Social Media,Consumer
+287,2025-03-28,Delhi,Social Media,SMB
+288,2025-11-05,Bengaluru,Paid Ads,Consumer
+289,2025-10-20,Delhi,Organic Search,Consumer
+290,2025-09-13,Hyderabad,Paid Ads,Consumer
+291,2026-03-13,Delhi,Paid Ads,Consumer
+292,2025-05-25,Hyderabad,Referral,Consumer
+293,2026-05-31,Delhi,Social Media,SMB
+294,2025-06-29,Bengaluru,Paid Ads,Consumer
+295,2025-10-22,Bengaluru,Paid Ads,SMB
+296,2025-10-09,Bengaluru,Direct,Consumer
+297,2026-04-04,Mumbai,Referral,Enterprise
+298,2025-08-26,Mumbai,Paid Ads,Consumer
+299,2025-06-03,Pune,Paid Ads,Consumer
+300,2025-01-12,Bengaluru,Organic Search,Consumer
+301,2025-07-16,Bengaluru,Direct,Consumer
+302,2026-03-23,Hyderabad,Paid Ads,Consumer
+303,2025-01-06,Pune,Organic Search,SMB
+304,2026-04-29,Bengaluru,Direct,Consumer
+305,2025-10-21,Chennai,Referral,Consumer
+306,2025-03-17,Kolkata,Organic Search,Consumer
+307,2025-06-13,Hyderabad,Organic Search,Enterprise
+308,2025-10-27,Hyderabad,Organic Search,Consumer
+309,2025-06-20,Mumbai,Social Media,Consumer
+310,2025-02-28,Ahmedabad,Organic Search,Consumer
+311,2025-12-26,Delhi,Direct,Consumer
+312,2025-12-30,Kolkata,Direct,Consumer
+313,2025-03-06,Hyderabad,Social Media,Consumer
+314,2025-06-01,Mumbai,Social Media,Consumer
+315,2025-05-12,Mumbai,Paid Ads,Consumer
+316,2025-12-23,Pune,Organic Search,Consumer
+317,2026-01-30,Hyderabad,Referral,Consumer
+318,2026-01-28,Mumbai,Organic Search,SMB
+319,2026-05-22,Pune,Organic Search,Consumer
+320,2026-02-20,Chennai,Paid Ads,Consumer
+321,2025-06-23,Delhi,Organic Search,Consumer
+322,2025-02-28,Delhi,Paid Ads,Consumer
+323,2025-11-28,Mumbai,Referral,SMB
+324,2026-05-10,Chennai,Referral,Consumer
+325,2026-06-11,Bengaluru,Social Media,Consumer
+326,2025-05-05,Kolkata,Email,Consumer
+327,2025-05-08,Bengaluru,Paid Ads,Consumer
+328,2025-01-21,Hyderabad,Email,Enterprise
+329,2025-03-18,Bengaluru,Social Media,Consumer
+330,2025-10-27,Mumbai,Organic Search,Consumer
+331,2025-10-23,Pune,Direct,SMB
+332,2025-07-20,Delhi,Paid Ads,SMB
+333,2025-06-17,Delhi,Organic Search,Consumer
+334,2026-03-25,Ahmedabad,Organic Search,Consumer
+335,2025-09-06,Ahmedabad,Paid Ads,Consumer
+336,2026-03-13,Chennai,Paid Ads,SMB
+337,2026-06-05,Mumbai,Social Media,SMB
+338,2025-06-21,Hyderabad,Email,Consumer
+339,2025-04-20,Kolkata,Paid Ads,SMB
+340,2026-05-30,Bengaluru,Social Media,Consumer
+341,2025-12-09,Mumbai,Paid Ads,Consumer
+342,2025-06-07,Chennai,Email,Consumer
+343,2025-12-02,Delhi,Organic Search,SMB
+344,2025-10-06,Hyderabad,Organic Search,Consumer
+345,2026-05-04,Ahmedabad,Social Media,Consumer
+346,2025-05-19,Hyderabad,Social Media,Consumer
+347,2026-06-20,Delhi,Referral,SMB
+348,2026-05-21,Bengaluru,Social Media,SMB
+349,2025-04-08,Delhi,Referral,Consumer
+350,2025-03-30,Mumbai,Paid Ads,Consumer
+351,2025-10-15,Chennai,Organic Search,SMB
+352,2025-01-25,Chennai,Organic Search,SMB
+353,2025-06-11,Bengaluru,Organic Search,Consumer
+354,2025-08-23,Bengaluru,Paid Ads,Consumer
+355,2026-06-08,Kolkata,Paid Ads,SMB
+356,2026-06-20,Mumbai,Paid Ads,Enterprise
+357,2025-03-23,Delhi,Social Media,Consumer
+358,2026-04-27,Delhi,Paid Ads,Consumer
+359,2025-02-19,Pune,Social Media,Consumer
+360,2026-02-09,Mumbai,Social Media,SMB
+361,2026-04-02,Hyderabad,Paid Ads,Consumer
+362,2026-04-27,Bengaluru,Paid Ads,Consumer
+363,2025-05-01,Hyderabad,Social Media,Consumer
+364,2026-04-28,Mumbai,Social Media,SMB
+365,2025-03-04,Delhi,Paid Ads,SMB
+366,2025-10-08,Delhi,Paid Ads,Enterprise
+367,2025-09-11,Bengaluru,Referral,Consumer
+368,2025-06-20,Mumbai,Social Media,SMB
+369,2025-01-12,Mumbai,Organic Search,SMB
+370,2026-02-21,Bengaluru,Paid Ads,Consumer
+371,2025-07-01,Mumbai,Email,Consumer
+372,2025-12-24,Ahmedabad,Organic Search,Enterprise
+373,2025-08-10,Delhi,Email,Consumer
+374,2025-07-21,Chennai,Organic Search,Consumer
+375,2026-04-24,Ahmedabad,Social Media,Consumer
+376,2025-02-21,Mumbai,Paid Ads,SMB
+377,2026-02-02,Hyderabad,Organic Search,Consumer
+378,2026-02-08,Kolkata,Email,SMB
+379,2025-07-25,Hyderabad,Paid Ads,Consumer
+380,2025-05-22,Delhi,Direct,SMB
+381,2025-01-03,Delhi,Paid Ads,Consumer
+382,2026-05-21,Mumbai,Email,SMB
+383,2026-05-27,Delhi,Direct,SMB
+384,2025-05-11,Ahmedabad,Social Media,Consumer
+385,2025-01-18,Ahmedabad,Organic Search,Consumer
+386,2025-03-08,Mumbai,Referral,SMB
+387,2025-02-06,Pune,Social Media,Consumer
+388,2026-03-25,Bengaluru,Direct,Consumer
+389,2026-04-27,Kolkata,Paid Ads,Consumer
+390,2025-03-24,Mumbai,Paid Ads,Enterprise
+391,2026-02-08,Kolkata,Organic Search,Consumer
+392,2025-04-07,Chennai,Referral,Consumer
+393,2025-07-18,Mumbai,Direct,Enterprise
+394,2025-11-20,Mumbai,Organic Search,Consumer
+395,2026-01-24,Chennai,Referral,Consumer
+396,2026-04-18,Mumbai,Direct,Consumer
+397,2025-01-25,Delhi,Organic Search,Consumer
+398,2025-04-17,Kolkata,Organic Search,Consumer
+399,2025-06-01,Hyderabad,Referral,SMB
+400,2025-06-17,Delhi,Social Media,Consumer
+401,2026-06-23,Delhi,Organic Search,SMB
+402,2026-02-24,Mumbai,Email,Consumer
+403,2025-06-23,Ahmedabad,Social Media,Consumer
+404,2026-06-09,Bengaluru,Email,Consumer
+405,2025-09-27,Mumbai,Email,Consumer
+406,2025-09-28,Bengaluru,Email,SMB
+407,2025-08-23,Ahmedabad,Social Media,Consumer
+408,2025-03-19,Mumbai,Organic Search,Consumer
+409,2026-05-20,Chennai,Social Media,Consumer
+410,2025-01-08,Pune,Organic Search,SMB
+411,2025-04-05,Chennai,Social Media,Consumer
+412,2025-05-05,Ahmedabad,Organic Search,SMB
+413,2025-05-31,Chennai,Social Media,Consumer
+414,2025-03-13,Ahmedabad,Organic Search,Consumer
+415,2025-01-10,Mumbai,Paid Ads,SMB
+416,2026-01-01,Chennai,Organic Search,Consumer
+417,2026-06-08,Delhi,Social Media,Consumer
+418,2025-03-07,Delhi,Referral,Enterprise
+419,2025-06-10,Kolkata,Organic Search,Consumer
+420,2025-10-01,Ahmedabad,Email,Consumer
+421,2026-05-16,Pune,Email,Consumer
+422,2026-01-10,Delhi,Paid Ads,Consumer
+423,2026-02-18,Delhi,Social Media,SMB
+424,2025-11-10,Bengaluru,Paid Ads,Consumer
+425,2025-08-14,Bengaluru,Organic Search,Enterprise
+426,2025-04-18,Delhi,Social Media,Consumer
+427,2026-04-12,Mumbai,Organic Search,Enterprise
+428,2026-03-11,Mumbai,Email,SMB
+429,2025-01-14,Pune,Direct,Enterprise
+430,2026-01-22,Delhi,Email,Consumer
+431,2025-02-15,Kolkata,Social Media,Consumer
+432,2026-02-04,Hyderabad,Social Media,Consumer
+433,2026-03-23,Mumbai,Direct,Consumer
+434,2025-03-12,Mumbai,Organic Search,Consumer
+435,2025-08-23,Bengaluru,Organic Search,SMB
+436,2025-03-08,Ahmedabad,Social Media,Consumer
+437,2025-11-03,Bengaluru,Paid Ads,SMB
+438,2026-05-16,Delhi,Paid Ads,Consumer
+439,2025-02-13,Kolkata,Organic Search,Enterprise
+440,2025-08-03,Ahmedabad,Social Media,Consumer
+441,2026-06-10,Bengaluru,Paid Ads,Consumer
+442,2025-06-12,Mumbai,Organic Search,SMB
+443,2025-03-13,Mumbai,Organic Search,SMB
+444,2025-09-21,Mumbai,Paid Ads,SMB
+445,2025-10-02,Mumbai,Email,Enterprise
+446,2025-12-24,Hyderabad,Paid Ads,Consumer
+447,2025-06-19,Kolkata,Social Media,SMB
+448,2026-06-01,Delhi,Referral,Consumer
+449,2025-10-09,Hyderabad,Paid Ads,Consumer
+450,2025-06-04,Bengaluru,Email,Consumer
+451,2026-06-03,Chennai,Referral,Consumer
+452,2026-05-15,Hyderabad,Social Media,Consumer
+453,2025-09-27,Chennai,Organic Search,SMB
+454,2025-01-14,Ahmedabad,Organic Search,Consumer
+455,2025-11-19,Bengaluru,Direct,Enterprise
+456,2025-10-27,Mumbai,Referral,Consumer
+457,2025-03-22,Bengaluru,Direct,Consumer
+458,2025-12-09,Delhi,Email,Consumer
+459,2026-03-31,Ahmedabad,Organic Search,Consumer
+460,2025-02-27,Bengaluru,Referral,Consumer
+461,2026-01-26,Pune,Paid Ads,SMB
+462,2025-03-17,Delhi,Referral,Consumer
+463,2026-02-09,Mumbai,Organic Search,Consumer
+464,2025-08-15,Bengaluru,Paid Ads,SMB
+465,2025-01-04,Hyderabad,Referral,Consumer
+466,2026-06-06,Hyderabad,Referral,SMB
+467,2025-03-31,Delhi,Social Media,SMB
+468,2025-11-18,Bengaluru,Paid Ads,Consumer
+469,2025-04-08,Pune,Paid Ads,Consumer
+470,2026-05-19,Mumbai,Direct,Consumer
+471,2026-02-03,Kolkata,Paid Ads,Consumer
+472,2026-03-11,Mumbai,Paid Ads,Consumer
+473,2025-08-22,Mumbai,Social Media,Enterprise
+474,2025-09-10,Delhi,Paid Ads,Consumer
+475,2025-12-09,Delhi,Social Media,SMB
+476,2026-02-28,Delhi,Paid Ads,Consumer
+477,2026-04-03,Delhi,Email,Consumer
+478,2025-01-10,Ahmedabad,Email,Consumer
+479,2025-12-25,Delhi,Direct,Consumer
+480,2025-02-28,Delhi,Social Media,Enterprise
+481,2025-06-05,Delhi,Paid Ads,Consumer
+482,2026-03-24,Mumbai,Referral,Consumer
+483,2025-05-16,Hyderabad,Email,Consumer
+484,2026-03-07,Bengaluru,Social Media,Consumer
+485,2025-09-08,Hyderabad,Referral,SMB
+486,2025-05-06,Mumbai,Referral,SMB
+487,2025-06-30,Ahmedabad,Social Media,SMB
+488,2025-10-14,Delhi,Referral,Consumer
+489,2026-02-18,Kolkata,Organic Search,Consumer
+490,2025-11-24,Delhi,Paid Ads,SMB
+491,2026-05-19,Mumbai,Social Media,Consumer
+492,2026-04-14,Chennai,Organic Search,Consumer
+493,2026-02-11,Hyderabad,Email,Consumer
+494,2025-11-22,Chennai,Social Media,Consumer
+495,2025-06-06,Delhi,Organic Search,SMB
+496,2025-08-11,Hyderabad,Email,Consumer
+497,2025-03-06,Chennai,Referral,Enterprise
+498,2025-07-22,Hyderabad,Referral,Consumer
+499,2026-05-16,Bengaluru,Paid Ads,Consumer
+500,2025-08-18,Hyderabad,Email,Consumer
+501,2025-03-03,Hyderabad,Paid Ads,Consumer
+502,2025-12-19,Ahmedabad,Social Media,Consumer
+503,2026-06-04,Bengaluru,Organic Search,Consumer
+504,2026-04-14,Delhi,Social Media,Consumer
+505,2025-05-29,Chennai,Referral,SMB
+506,2025-09-03,Delhi,Social Media,Consumer
+507,2025-10-14,Pune,Paid Ads,Consumer
+508,2025-05-14,Delhi,Referral,Consumer
+509,2025-05-26,Bengaluru,Referral,SMB
+510,2025-05-08,Pune,Paid Ads,Consumer
+511,2026-06-22,Mumbai,Direct,Consumer
+512,2026-02-07,Mumbai,Referral,Consumer
+513,2026-03-31,Hyderabad,Direct,Consumer
+514,2026-03-17,Pune,Direct,Consumer
+515,2026-06-02,Kolkata,Email,Consumer
+516,2025-02-26,Bengaluru,Referral,Enterprise
+517,2026-04-22,Mumbai,Social Media,Consumer
+518,2025-02-05,Ahmedabad,Organic Search,Consumer
+519,2025-09-14,Mumbai,Social Media,Consumer
+520,2025-11-17,Mumbai,Referral,Consumer
+521,2025-07-13,Bengaluru,Social Media,Consumer
+522,2025-03-20,Delhi,Email,Consumer
+523,2025-04-14,Kolkata,Organic Search,Consumer
+524,2026-03-22,Pune,Paid Ads,Consumer
+525,2025-06-22,Pune,Social Media,Consumer
+526,2025-06-17,Mumbai,Paid Ads,SMB
+527,2026-05-14,Bengaluru,Organic Search,Consumer
+528,2025-03-19,Delhi,Organic Search,Consumer
+529,2026-05-10,Mumbai,Email,Enterprise
+530,2026-05-13,Bengaluru,Paid Ads,SMB
+531,2025-11-20,Bengaluru,Organic Search,Consumer
+532,2025-03-31,Mumbai,Organic Search,SMB
+533,2025-03-26,Delhi,Paid Ads,Consumer
+534,2025-06-03,Pune,Organic Search,Consumer
+535,2025-11-08,Mumbai,Referral,SMB
+536,2025-03-24,Delhi,Referral,SMB
+537,2025-09-04,Chennai,Organic Search,Consumer
+538,2025-03-04,Pune,Social Media,Consumer
+539,2025-10-19,Chennai,Organic Search,Consumer
+540,2025-01-12,Delhi,Paid Ads,Consumer
+541,2026-01-18,Chennai,Email,Enterprise
+542,2025-01-30,Bengaluru,Social Media,Consumer
+543,2025-04-16,Bengaluru,Email,Consumer
+544,2025-04-05,Mumbai,Organic Search,Consumer
+545,2026-03-25,Delhi,Paid Ads,Consumer
+546,2025-01-29,Delhi,Paid Ads,Consumer
+547,2025-08-20,Bengaluru,Paid Ads,Enterprise
+548,2025-11-16,Pune,Direct,Consumer
+549,2025-10-06,Bengaluru,Organic Search,Consumer
+550,2026-01-03,Bengaluru,Email,Consumer
+551,2026-03-10,Mumbai,Email,Consumer
+552,2025-08-01,Delhi,Social Media,Consumer
+553,2026-03-24,Bengaluru,Paid Ads,Consumer
+554,2025-06-21,Bengaluru,Social Media,Consumer
+555,2026-06-16,Bengaluru,Paid Ads,Consumer
+556,2025-09-30,Pune,Referral,SMB
+557,2026-02-02,Kolkata,Paid Ads,Consumer
+558,2026-04-18,Delhi,Direct,Consumer
+559,2026-03-05,Hyderabad,Social Media,Consumer
+560,2026-04-05,Chennai,Social Media,Consumer
+561,2025-10-17,Ahmedabad,Referral,Enterprise
+562,2025-01-24,Hyderabad,Social Media,Consumer
+563,2025-09-24,Kolkata,Email,Consumer
+564,2025-04-09,Kolkata,Organic Search,Consumer
+565,2026-04-26,Chennai,Direct,Enterprise
+566,2025-05-08,Delhi,Email,Consumer
+567,2025-05-04,Mumbai,Email,Consumer
+568,2025-05-15,Mumbai,Paid Ads,Consumer
+569,2025-12-13,Delhi,Email,Consumer
+570,2025-11-05,Delhi,Paid Ads,SMB
+571,2026-05-28,Delhi,Referral,Consumer
+572,2025-08-13,Hyderabad,Organic Search,Consumer
+573,2025-06-02,Delhi,Paid Ads,Consumer
+574,2025-01-27,Chennai,Paid Ads,SMB
+575,2025-01-04,Mumbai,Paid Ads,Consumer
+576,2025-07-21,Bengaluru,Paid Ads,Consumer
+577,2026-05-15,Chennai,Email,Enterprise
+578,2025-10-10,Chennai,Organic Search,Consumer
+579,2026-04-28,Ahmedabad,Referral,SMB
+580,2025-02-24,Kolkata,Organic Search,SMB
+581,2025-02-20,Kolkata,Referral,SMB
+582,2026-03-27,Bengaluru,Referral,Consumer
+583,2025-02-27,Delhi,Paid Ads,Consumer
+584,2025-01-29,Bengaluru,Referral,SMB
+585,2025-08-07,Hyderabad,Email,SMB
+586,2026-05-15,Kolkata,Referral,Enterprise
+587,2026-01-08,Bengaluru,Paid Ads,Consumer
+588,2025-02-23,Delhi,Paid Ads,Consumer
+589,2026-03-29,Bengaluru,Referral,Consumer
+590,2026-04-01,Mumbai,Paid Ads,Consumer
+591,2026-03-09,Mumbai,Referral,Consumer
+592,2026-05-03,Mumbai,Paid Ads,SMB
+593,2025-05-10,Ahmedabad,Referral,Consumer
+594,2026-06-13,Delhi,Organic Search,Consumer
+595,2025-06-23,Chennai,Organic Search,Consumer
+596,2026-03-10,Pune,Direct,Consumer
+597,2025-11-09,Mumbai,Email,SMB
+598,2026-02-25,Mumbai,Email,Consumer
+599,2025-12-06,Chennai,Direct,Consumer
+600,2025-12-13,Bengaluru,Paid Ads,Consumer
+601,2025-11-29,Kolkata,Paid Ads,Consumer
+602,2026-02-25,Mumbai,Organic Search,Consumer
+603,2026-02-04,Hyderabad,Social Media,SMB
+604,2025-03-14,Chennai,Organic Search,SMB
+605,2026-03-23,Bengaluru,Direct,Consumer
+606,2025-10-17,Bengaluru,Organic Search,Consumer
+607,2025-06-24,Ahmedabad,Organic Search,Consumer
+608,2025-10-05,Bengaluru,Organic Search,Consumer
+609,2026-06-07,Delhi,Organic Search,Consumer
+610,2026-04-09,Delhi,Organic Search,SMB
+611,2026-03-27,Bengaluru,Social Media,Consumer
+612,2025-09-07,Pune,Paid Ads,SMB
+613,2026-02-28,Pune,Social Media,Consumer
+614,2025-07-27,Bengaluru,Email,Consumer
+615,2026-01-06,Chennai,Social Media,Consumer
+616,2025-12-12,Bengaluru,Referral,Consumer
+617,2025-05-15,Mumbai,Paid Ads,Consumer
+618,2025-05-24,Hyderabad,Organic Search,SMB
+619,2025-02-03,Ahmedabad,Paid Ads,Consumer
+620,2025-03-17,Mumbai,Direct,Consumer
+621,2025-08-23,Bengaluru,Social Media,Consumer
+622,2025-09-16,Delhi,Paid Ads,Consumer
+623,2025-03-31,Chennai,Paid Ads,Consumer
+624,2025-08-14,Mumbai,Email,Consumer
+625,2025-11-23,Delhi,Social Media,Consumer
+626,2025-05-06,Pune,Social Media,Consumer
+627,2025-07-02,Bengaluru,Email,SMB
+628,2025-07-18,Mumbai,Social Media,SMB
+629,2025-09-30,Mumbai,Social Media,Consumer
+630,2025-07-17,Delhi,Organic Search,Consumer
+631,2026-02-02,Delhi,Organic Search,Consumer
+632,2025-06-26,Chennai,Direct,Consumer
+633,2025-08-23,Hyderabad,Social Media,Consumer
+634,2025-07-24,Pune,Paid Ads,Consumer
+635,2025-04-09,Ahmedabad,Social Media,Consumer
+636,2026-01-06,Delhi,Organic Search,Consumer
+637,2025-05-08,Delhi,Email,Consumer
+638,2025-06-10,Kolkata,Organic Search,SMB
+639,2026-03-05,Bengaluru,Referral,Consumer
+640,2026-05-28,Pune,Social Media,Consumer
+641,2025-12-29,Pune,Paid Ads,Consumer
+642,2026-05-10,Mumbai,Organic Search,SMB
+643,2026-04-07,Delhi,Email,SMB
+644,2025-09-17,Bengaluru,Organic Search,Consumer
+645,2026-02-20,Mumbai,Organic Search,Consumer
+646,2025-06-27,Delhi,Referral,Consumer
+647,2025-09-06,Bengaluru,Paid Ads,Consumer
+648,2025-10-17,Chennai,Paid Ads,Consumer
+649,2026-06-03,Kolkata,Organic Search,Consumer
+650,2026-04-04,Chennai,Email,Consumer
+651,2025-09-22,Bengaluru,Paid Ads,SMB
+652,2025-12-19,Bengaluru,Organic Search,Consumer
+653,2025-04-20,Bengaluru,Paid Ads,Consumer
+654,2026-03-11,Mumbai,Organic Search,Consumer
+655,2025-10-26,Ahmedabad,Paid Ads,Consumer
+656,2025-10-15,Delhi,Organic Search,Consumer
+657,2026-02-18,Bengaluru,Organic Search,SMB
+658,2025-12-08,Chennai,Paid Ads,SMB
+659,2025-02-09,Delhi,Email,Consumer
+660,2025-06-05,Mumbai,Organic Search,SMB
+661,2025-04-06,Mumbai,Organic Search,Consumer
+662,2026-02-01,Hyderabad,Email,Consumer
+663,2025-01-19,Chennai,Email,Consumer
+664,2025-04-20,Bengaluru,Social Media,Consumer
+665,2025-11-19,Kolkata,Organic Search,Consumer
+666,2026-01-11,Chennai,Paid Ads,SMB
+667,2025-09-29,Chennai,Organic Search,Consumer
+668,2026-04-10,Bengaluru,Organic Search,SMB
+669,2026-05-12,Mumbai,Paid Ads,Consumer
+670,2025-03-13,Chennai,Social Media,SMB
+671,2026-05-30,Bengaluru,Paid Ads,Consumer
+672,2025-11-28,Hyderabad,Social Media,SMB
+673,2025-12-10,Pune,Paid Ads,Consumer
+674,2025-02-21,Mumbai,Paid Ads,Consumer
+675,2025-12-02,Chennai,Referral,Consumer
+676,2026-01-27,Kolkata,Email,SMB
+677,2025-11-10,Pune,Paid Ads,Consumer
+678,2025-02-15,Delhi,Social Media,Consumer
+679,2025-10-10,Kolkata,Paid Ads,SMB
+680,2026-05-21,Delhi,Organic Search,Consumer
+681,2026-01-26,Pune,Referral,SMB
+682,2025-03-16,Chennai,Organic Search,Consumer
+683,2026-06-03,Pune,Paid Ads,Consumer
+684,2026-06-02,Bengaluru,Paid Ads,Consumer
+685,2025-04-02,Mumbai,Organic Search,Consumer
+686,2026-03-09,Bengaluru,Organic Search,Consumer
+687,2025-08-08,Delhi,Paid Ads,Consumer
+688,2025-11-17,Delhi,Direct,Consumer
+689,2025-08-29,Hyderabad,Social Media,SMB
+690,2026-02-27,Delhi,Paid Ads,SMB
+691,2026-06-23,Chennai,Organic Search,Consumer
+692,2026-03-06,Kolkata,Social Media,Consumer
+693,2026-05-18,Bengaluru,Organic Search,Consumer
+694,2026-05-26,Pune,Social Media,SMB
+695,2025-02-18,Hyderabad,Referral,SMB
+696,2025-05-17,Delhi,Paid Ads,Consumer
+697,2026-01-25,Mumbai,Paid Ads,Consumer
+698,2025-11-15,Chennai,Organic Search,SMB
+699,2025-01-28,Ahmedabad,Organic Search,SMB
+700,2025-02-21,Pune,Paid Ads,Consumer
+701,2025-10-09,Kolkata,Email,SMB
+702,2025-11-29,Ahmedabad,Organic Search,Consumer
+703,2025-04-01,Bengaluru,Social Media,Consumer
+704,2025-04-03,Hyderabad,Referral,SMB
+705,2025-03-11,Delhi,Organic Search,Consumer
+706,2025-11-02,Ahmedabad,Organic Search,Consumer
+707,2025-01-05,Mumbai,Paid Ads,SMB
+708,2025-11-06,Delhi,Social Media,SMB
+709,2025-09-15,Kolkata,Paid Ads,Consumer
+710,2025-09-09,Bengaluru,Referral,Consumer
+711,2026-01-02,Chennai,Email,SMB
+712,2025-10-10,Bengaluru,Referral,Consumer
+713,2026-01-28,Ahmedabad,Direct,Enterprise
+714,2026-02-17,Kolkata,Referral,SMB
+715,2026-05-12,Bengaluru,Email,Consumer
+716,2026-03-08,Pune,Email,Consumer
+717,2025-10-07,Bengaluru,Referral,SMB
+718,2025-09-23,Hyderabad,Referral,Enterprise
+719,2025-05-08,Hyderabad,Direct,Consumer
+720,2025-11-20,Chennai,Paid Ads,Consumer
+721,2025-03-17,Mumbai,Social Media,SMB
+722,2026-05-18,Bengaluru,Social Media,Consumer
+723,2026-04-02,Pune,Email,Consumer
+724,2025-03-06,Hyderabad,Paid Ads,SMB
+725,2026-03-01,Delhi,Email,SMB
+726,2025-03-05,Mumbai,Referral,SMB
+727,2026-01-25,Bengaluru,Direct,Consumer
+728,2025-02-17,Chennai,Organic Search,Consumer
+729,2025-09-21,Mumbai,Referral,SMB
+730,2025-12-22,Delhi,Referral,Consumer
+731,2026-01-29,Ahmedabad,Direct,Consumer
+732,2025-08-15,Mumbai,Email,SMB
+733,2026-05-13,Pune,Social Media,SMB
+734,2026-02-23,Bengaluru,Social Media,SMB
+735,2025-04-23,Chennai,Organic Search,Consumer
+736,2025-12-29,Pune,Direct,Enterprise
+737,2026-01-30,Kolkata,Organic Search,Consumer
+738,2025-06-30,Bengaluru,Referral,Consumer
+739,2026-02-03,Delhi,Referral,SMB
+740,2026-05-01,Pune,Paid Ads,Consumer
+741,2026-03-18,Bengaluru,Organic Search,SMB
+742,2026-02-16,Bengaluru,Organic Search,Consumer
+743,2025-12-09,Mumbai,Email,SMB
+744,2025-05-27,Ahmedabad,Social Media,SMB
+745,2026-03-06,Pune,Organic Search,SMB
+746,2025-07-16,Hyderabad,Referral,Consumer
+747,2025-10-15,Pune,Organic Search,Consumer
+748,2025-06-19,Delhi,Email,Enterprise
+749,2025-06-19,Delhi,Paid Ads,Enterprise
+750,2025-03-27,Delhi,Organic Search,Enterprise
+751,2026-06-04,Hyderabad,Organic Search,Consumer
+752,2025-03-21,Bengaluru,Social Media,Consumer
+753,2025-02-16,Kolkata,Paid Ads,SMB
+754,2026-05-21,Chennai,Referral,SMB
+755,2025-10-27,Bengaluru,Paid Ads,Consumer
+756,2025-08-25,Hyderabad,Paid Ads,Consumer
+757,2026-02-03,Mumbai,Paid Ads,Consumer
+758,2025-07-26,Ahmedabad,Paid Ads,Consumer
+759,2025-03-11,Kolkata,Direct,Consumer
+760,2026-01-30,Kolkata,Organic Search,Consumer
+761,2025-04-06,Bengaluru,Direct,Consumer
+762,2025-10-26,Mumbai,Paid Ads,SMB
+763,2026-05-28,Bengaluru,Organic Search,SMB
+764,2026-05-21,Mumbai,Organic Search,Enterprise
+765,2025-07-14,Mumbai,Organic Search,Consumer
+766,2026-02-26,Mumbai,Referral,Consumer
+767,2025-11-27,Ahmedabad,Social Media,Consumer
+768,2025-09-16,Mumbai,Paid Ads,Consumer
+769,2025-03-17,Mumbai,Social Media,Consumer
+770,2025-07-23,Chennai,Social Media,SMB
+771,2025-12-19,Hyderabad,Direct,SMB
+772,2026-06-17,Pune,Direct,SMB
+773,2025-01-03,Hyderabad,Referral,Consumer
+774,2026-01-23,Kolkata,Email,Consumer
+775,2026-04-03,Hyderabad,Referral,Consumer
+776,2026-05-29,Delhi,Paid Ads,Consumer
+777,2025-08-17,Pune,Referral,SMB
+778,2025-03-05,Delhi,Organic Search,Consumer
+779,2025-05-27,Bengaluru,Referral,SMB
+780,2026-04-05,Delhi,Direct,Consumer
+781,2026-04-20,Mumbai,Organic Search,Enterprise
+782,2025-12-11,Chennai,Email,Enterprise
+783,2025-03-08,Bengaluru,Direct,Consumer
+784,2025-03-07,Mumbai,Organic Search,SMB
+785,2025-09-16,Bengaluru,Social Media,Consumer
+786,2025-11-14,Chennai,Direct,SMB
+787,2025-01-18,Bengaluru,Direct,SMB
+788,2026-01-06,Pune,Organic Search,SMB
+789,2025-10-22,Chennai,Paid Ads,SMB
+790,2025-01-07,Mumbai,Referral,Consumer
+791,2025-02-21,Pune,Organic Search,SMB
+792,2025-09-03,Bengaluru,Paid Ads,SMB
+793,2026-01-26,Bengaluru,Organic Search,Consumer
+794,2026-03-22,Pune,Organic Search,Consumer
+795,2025-08-21,Kolkata,Social Media,SMB
+796,2025-06-09,Bengaluru,Social Media,Consumer
+797,2026-06-07,Hyderabad,Social Media,Consumer
+798,2025-09-05,Bengaluru,Referral,SMB
+799,2025-06-20,Delhi,Paid Ads,Consumer
+800,2025-08-27,Hyderabad,Paid Ads,Consumer
+801,2025-01-07,Hyderabad,Organic Search,Consumer
+802,2025-06-13,Hyderabad,Organic Search,Consumer
+803,2025-10-06,Mumbai,Paid Ads,SMB
+804,2026-05-11,Pune,Organic Search,Consumer
+805,2026-02-03,Hyderabad,Organic Search,Consumer
+806,2026-02-26,Pune,Organic Search,SMB
+807,2025-10-22,Mumbai,Social Media,SMB
+808,2025-03-01,Delhi,Social Media,SMB
+809,2025-07-31,Delhi,Direct,Consumer
+810,2026-06-23,Mumbai,Referral,SMB
+811,2025-01-24,Bengaluru,Social Media,Consumer
+812,2026-04-20,Delhi,Organic Search,Consumer
+813,2026-01-05,Pune,Social Media,Consumer
+814,2025-06-03,Bengaluru,Organic Search,SMB
+815,2026-02-25,Chennai,Paid Ads,Consumer
+816,2026-03-28,Delhi,Paid Ads,SMB
+817,2025-01-24,Pune,Paid Ads,Consumer
+818,2025-02-27,Delhi,Paid Ads,Consumer
+819,2025-12-26,Delhi,Referral,Consumer
+820,2026-06-24,Hyderabad,Email,Consumer
+821,2025-01-13,Kolkata,Referral,SMB
+822,2025-12-26,Delhi,Social Media,SMB
+823,2025-03-15,Delhi,Social Media,SMB
+824,2025-12-18,Hyderabad,Organic Search,Consumer
+825,2025-12-03,Pune,Referral,Consumer
+826,2025-02-18,Mumbai,Social Media,Consumer
+827,2026-01-03,Delhi,Paid Ads,SMB
+828,2026-04-30,Delhi,Paid Ads,Consumer
+829,2026-04-12,Kolkata,Direct,Consumer
+830,2025-01-16,Delhi,Social Media,SMB
+831,2025-05-13,Delhi,Paid Ads,Consumer
+832,2025-05-11,Ahmedabad,Social Media,Consumer
+833,2025-09-02,Delhi,Paid Ads,Consumer
+834,2025-03-19,Mumbai,Paid Ads,Consumer
+835,2026-04-07,Bengaluru,Paid Ads,Consumer
+836,2026-02-24,Mumbai,Paid Ads,Consumer
+837,2026-03-13,Mumbai,Referral,SMB
+838,2025-04-18,Delhi,Organic Search,Consumer
+839,2025-01-08,Pune,Referral,Consumer
+840,2026-05-07,Pune,Paid Ads,Consumer
+841,2025-06-06,Mumbai,Referral,Consumer
+842,2025-12-21,Hyderabad,Social Media,Consumer
+843,2026-05-07,Mumbai,Social Media,Consumer
+844,2025-01-20,Ahmedabad,Social Media,Consumer
+845,2025-01-03,Mumbai,Direct,Consumer
+846,2025-01-03,Hyderabad,Social Media,SMB
+847,2025-03-26,Bengaluru,Referral,Enterprise
+848,2025-01-28,Hyderabad,Referral,Consumer
+849,2026-03-19,Delhi,Organic Search,Consumer
+850,2025-11-24,Pune,Paid Ads,SMB
+851,2026-06-14,Bengaluru,Paid Ads,Enterprise
+852,2026-03-09,Kolkata,Paid Ads,SMB
+853,2026-06-05,Delhi,Paid Ads,Consumer
+854,2025-05-09,Pune,Paid Ads,Consumer
+855,2025-06-05,Chennai,Social Media,Consumer
+856,2026-04-04,Ahmedabad,Organic Search,SMB
+857,2025-05-13,Bengaluru,Referral,Consumer
+858,2025-01-31,Bengaluru,Paid Ads,Consumer
+859,2025-12-28,Bengaluru,Referral,Consumer
+860,2026-03-09,Bengaluru,Organic Search,Consumer
+861,2026-06-07,Hyderabad,Paid Ads,Consumer
+862,2026-05-17,Ahmedabad,Organic Search,Consumer
+863,2025-03-06,Ahmedabad,Social Media,Consumer
+864,2026-02-21,Delhi,Paid Ads,SMB
+865,2026-04-02,Hyderabad,Direct,Consumer
+866,2026-01-12,Chennai,Paid Ads,Consumer
+867,2026-03-19,Kolkata,Social Media,SMB
+868,2026-03-29,Bengaluru,Organic Search,SMB
+869,2025-08-30,Delhi,Social Media,Consumer
+870,2025-01-22,Chennai,Paid Ads,Consumer
+871,2025-09-04,Bengaluru,Paid Ads,Consumer
+872,2025-04-19,Delhi,Organic Search,Consumer
+873,2025-03-03,Ahmedabad,Organic Search,Consumer
+874,2025-03-09,Ahmedabad,Organic Search,Consumer
+875,2026-01-12,Kolkata,Direct,Consumer
+876,2025-09-30,Chennai,Paid Ads,Consumer
+877,2025-10-19,Bengaluru,Organic Search,Consumer
+878,2026-02-07,Bengaluru,Direct,Consumer
+879,2025-10-24,Delhi,Organic Search,SMB
+880,2025-12-07,Hyderabad,Paid Ads,Consumer
+881,2025-02-16,Delhi,Referral,Consumer
+882,2026-04-05,Hyderabad,Email,Consumer
+883,2025-08-31,Delhi,Referral,SMB
+884,2025-03-25,Pune,Paid Ads,Enterprise
+885,2026-03-16,Bengaluru,Direct,Consumer
+886,2026-02-01,Bengaluru,Organic Search,Consumer
+887,2025-01-29,Mumbai,Direct,Consumer
+888,2025-04-15,Mumbai,Email,Consumer
+889,2025-01-09,Chennai,Direct,SMB
+890,2025-05-27,Delhi,Organic Search,Consumer
+891,2025-02-23,Bengaluru,Organic Search,Enterprise
+892,2026-01-19,Pune,Social Media,Consumer
+893,2025-10-10,Delhi,Social Media,Consumer
+894,2026-06-14,Mumbai,Social Media,SMB
+895,2026-02-09,Bengaluru,Direct,Consumer
+896,2025-11-27,Mumbai,Social Media,SMB
+897,2025-10-03,Hyderabad,Paid Ads,Consumer
+898,2025-01-30,Bengaluru,Paid Ads,SMB
+899,2025-02-07,Mumbai,Organic Search,Consumer
+900,2025-11-29,Mumbai,Organic Search,Consumer
+901,2025-01-03,Hyderabad,Organic Search,SMB
+902,2025-01-23,Mumbai,Email,Consumer
+903,2025-04-29,Chennai,Referral,Consumer
+904,2026-04-23,Mumbai,Social Media,SMB
+905,2025-09-05,Hyderabad,Paid Ads,Consumer
+906,2026-01-19,Delhi,Social Media,SMB
+907,2025-08-11,Delhi,Email,Consumer
+908,2025-04-04,Mumbai,Email,Consumer
+909,2025-07-20,Chennai,Social Media,Consumer
+910,2025-02-19,Kolkata,Email,Consumer
+911,2026-02-20,Mumbai,Social Media,Enterprise
+912,2025-04-10,Mumbai,Paid Ads,Consumer
+913,2025-07-23,Kolkata,Email,Consumer
+914,2026-06-14,Delhi,Paid Ads,Consumer
+915,2025-11-16,Mumbai,Paid Ads,Consumer
+916,2025-09-05,Bengaluru,Paid Ads,Consumer
+917,2025-10-21,Hyderabad,Social Media,SMB
+918,2026-02-28,Pune,Social Media,SMB
+919,2025-05-18,Hyderabad,Social Media,SMB
+920,2025-12-10,Ahmedabad,Paid Ads,Consumer
+921,2026-04-17,Delhi,Organic Search,Consumer
+922,2025-11-06,Bengaluru,Email,Consumer
+923,2025-08-30,Delhi,Paid Ads,SMB
+924,2025-03-20,Bengaluru,Direct,Consumer
+925,2025-05-15,Bengaluru,Organic Search,Consumer
+926,2026-05-26,Mumbai,Social Media,Consumer
+927,2025-10-20,Bengaluru,Social Media,SMB
+928,2025-06-12,Pune,Email,SMB
+929,2025-08-14,Mumbai,Organic Search,SMB
+930,2025-11-09,Delhi,Email,Consumer
+931,2025-10-18,Hyderabad,Social Media,Enterprise
+932,2026-01-13,Hyderabad,Social Media,Consumer
+933,2025-05-20,Pune,Social Media,Consumer
+934,2025-12-17,Chennai,Organic Search,Consumer
+935,2025-08-28,Pune,Paid Ads,Consumer
+936,2026-05-23,Mumbai,Paid Ads,Consumer
+937,2025-03-27,Delhi,Paid Ads,Consumer
+938,2025-03-22,Hyderabad,Social Media,Consumer
+939,2025-09-07,Bengaluru,Paid Ads,Consumer
+940,2025-10-02,Mumbai,Organic Search,SMB
+941,2026-01-09,Bengaluru,Organic Search,SMB
+942,2025-08-07,Delhi,Organic Search,Consumer
+943,2026-05-09,Delhi,Organic Search,Consumer
+944,2025-09-14,Mumbai,Social Media,SMB
+945,2025-03-11,Chennai,Organic Search,Consumer
+946,2025-03-06,Kolkata,Email,Consumer
+947,2026-06-10,Bengaluru,Organic Search,Consumer
+948,2025-03-14,Kolkata,Organic Search,Consumer
+949,2026-05-27,Mumbai,Email,Consumer
+950,2025-05-31,Kolkata,Paid Ads,Consumer
+951,2025-02-20,Ahmedabad,Paid Ads,Consumer
+952,2025-06-14,Mumbai,Direct,Consumer
+953,2025-11-28,Pune,Direct,Consumer
+954,2025-08-20,Ahmedabad,Referral,Consumer
+955,2026-03-01,Kolkata,Organic Search,Consumer
+956,2025-11-26,Ahmedabad,Social Media,Consumer
+957,2025-08-05,Delhi,Direct,Consumer
+958,2025-12-09,Mumbai,Direct,Consumer
+959,2026-06-09,Chennai,Organic Search,Consumer
+960,2025-08-11,Hyderabad,Paid Ads,Consumer
+961,2025-03-24,Hyderabad,Paid Ads,Consumer
+962,2025-08-09,Delhi,Organic Search,Consumer
+963,2026-03-30,Hyderabad,Referral,Consumer
+964,2025-04-28,Mumbai,Paid Ads,Consumer
+965,2026-05-28,Pune,Paid Ads,SMB
+966,2025-11-14,Mumbai,Organic Search,Consumer
+967,2025-11-21,Pune,Paid Ads,SMB
+968,2025-06-21,Chennai,Organic Search,Consumer
+969,2026-05-13,Delhi,Paid Ads,Consumer
+970,2025-01-20,Delhi,Organic Search,SMB
+971,2025-06-11,Bengaluru,Direct,Consumer
+972,2025-08-14,Ahmedabad,Organic Search,Consumer
+973,2025-09-15,Pune,Social Media,Consumer
+974,2025-09-14,Bengaluru,Organic Search,Enterprise
+975,2025-03-21,Mumbai,Organic Search,Enterprise
+976,2025-05-02,Bengaluru,Organic Search,Consumer
+977,2025-02-21,Delhi,Organic Search,SMB
+978,2025-11-06,Ahmedabad,Organic Search,Consumer
+979,2025-07-09,Pune,Paid Ads,Consumer
+980,2025-11-02,Bengaluru,Social Media,Consumer
+981,2025-11-15,Chennai,Organic Search,Consumer
+982,2026-01-15,Bengaluru,Paid Ads,Consumer
+983,2025-10-23,Chennai,Social Media,SMB
+984,2025-12-16,Bengaluru,Organic Search,Consumer
+985,2025-11-14,Hyderabad,Paid Ads,Consumer
+986,2025-12-19,Kolkata,Organic Search,Consumer
+987,2025-11-29,Bengaluru,Organic Search,Consumer
+988,2025-06-20,Pune,Paid Ads,Consumer
+989,2025-05-13,Ahmedabad,Direct,Enterprise
+990,2026-03-02,Mumbai,Direct,Consumer
+991,2025-07-05,Mumbai,Direct,Consumer
+992,2025-10-24,Hyderabad,Paid Ads,SMB
+993,2025-04-17,Bengaluru,Organic Search,Enterprise
+994,2025-08-21,Mumbai,Paid Ads,SMB
+995,2025-10-14,Delhi,Organic Search,Consumer
+996,2025-12-05,Pune,Organic Search,Consumer
+997,2025-10-12,Bengaluru,Organic Search,Consumer
+998,2025-07-14,Bengaluru,Paid Ads,SMB
+999,2026-06-04,Chennai,Paid Ads,SMB
+1000,2025-10-04,Delhi,Organic Search,SMB
+1001,2026-03-13,Chennai,Referral,Consumer
+1002,2026-02-02,Delhi,Paid Ads,Consumer
+1003,2025-10-29,Ahmedabad,Email,Consumer
+1004,2026-04-24,Hyderabad,Organic Search,Consumer
+1005,2025-03-11,Mumbai,Social Media,Consumer
+1006,2026-05-13,Kolkata,Organic Search,Consumer
+1007,2026-04-05,Delhi,Paid Ads,Consumer
+1008,2025-09-29,Mumbai,Organic Search,SMB
+1009,2026-02-01,Mumbai,Organic Search,SMB
+1010,2025-10-08,Pune,Social Media,SMB
+1011,2025-05-26,Mumbai,Paid Ads,SMB
+1012,2026-03-08,Bengaluru,Organic Search,SMB
+1013,2025-05-13,Mumbai,Direct,Consumer
+1014,2025-06-19,Delhi,Organic Search,Consumer
+1015,2025-10-08,Delhi,Social Media,Consumer
+1016,2026-03-29,Delhi,Social Media,Consumer
+1017,2025-07-27,Bengaluru,Organic Search,Consumer
+1018,2025-09-24,Mumbai,Paid Ads,SMB
+1019,2025-01-23,Hyderabad,Organic Search,SMB
+1020,2025-03-04,Bengaluru,Referral,Enterprise
+1021,2025-01-31,Hyderabad,Organic Search,Enterprise
+1022,2025-02-08,Mumbai,Organic Search,SMB
+1023,2026-04-15,Mumbai,Paid Ads,Consumer
+1024,2026-03-31,Bengaluru,Email,SMB
+1025,2026-03-20,Delhi,Referral,SMB
+1026,2025-01-31,Delhi,Direct,SMB
+1027,2025-02-11,Chennai,Social Media,Consumer
+1028,2025-06-01,Bengaluru,Social Media,Consumer
+1029,2025-11-02,Delhi,Paid Ads,Enterprise
+1030,2025-06-30,Hyderabad,Email,Consumer
+1031,2025-09-21,Mumbai,Social Media,Consumer
+1032,2025-04-04,Delhi,Paid Ads,Consumer
+1033,2026-01-30,Bengaluru,Social Media,Consumer
+1034,2025-06-19,Delhi,Social Media,Consumer
+1035,2025-02-05,Mumbai,Organic Search,Enterprise
+1036,2026-02-06,Chennai,Paid Ads,SMB
+1037,2026-05-03,Ahmedabad,Paid Ads,SMB
+1038,2025-01-08,Mumbai,Email,Consumer
+1039,2025-08-24,Hyderabad,Paid Ads,Consumer
+1040,2026-03-23,Pune,Email,Consumer
+1041,2026-01-17,Bengaluru,Paid Ads,Consumer
+1042,2026-04-08,Chennai,Referral,Consumer
+1043,2025-08-13,Hyderabad,Organic Search,SMB
+1044,2025-07-21,Kolkata,Direct,Enterprise
+1045,2026-01-18,Ahmedabad,Paid Ads,Consumer
+1046,2025-03-24,Mumbai,Organic Search,Consumer
+1047,2025-05-10,Delhi,Organic Search,Consumer
+1048,2025-11-21,Delhi,Paid Ads,Consumer
+1049,2025-12-27,Mumbai,Paid Ads,Consumer
+1050,2025-03-06,Bengaluru,Referral,Consumer
+1051,2025-10-02,Ahmedabad,Direct,Consumer
+1052,2025-07-17,Mumbai,Social Media,Consumer
+1053,2025-09-28,Delhi,Social Media,SMB
+1054,2026-06-02,Chennai,Paid Ads,Consumer
+1055,2025-02-11,Bengaluru,Email,Consumer
+1056,2026-06-22,Delhi,Email,Consumer
+1057,2025-08-31,Ahmedabad,Paid Ads,Consumer
+1058,2026-02-21,Delhi,Direct,Consumer
+1059,2025-08-18,Mumbai,Paid Ads,SMB
+1060,2025-06-17,Mumbai,Referral,SMB
+1061,2026-02-21,Ahmedabad,Direct,Consumer
+1062,2026-01-07,Bengaluru,Referral,Consumer
+1063,2025-03-19,Delhi,Organic Search,Consumer
+1064,2026-01-16,Mumbai,Social Media,Consumer
+1065,2026-02-11,Delhi,Organic Search,Consumer
+1066,2025-07-29,Kolkata,Referral,SMB
+1067,2026-05-15,Delhi,Paid Ads,Consumer
+1068,2025-12-13,Ahmedabad,Referral,Consumer
+1069,2025-06-30,Bengaluru,Email,Consumer
+1070,2025-01-06,Delhi,Organic Search,Consumer
+1071,2025-12-31,Chennai,Paid Ads,SMB
+1072,2025-04-23,Delhi,Social Media,Consumer
+1073,2026-02-13,Bengaluru,Paid Ads,Consumer
+1074,2025-10-11,Chennai,Organic Search,Consumer
+1075,2025-09-10,Bengaluru,Organic Search,SMB
+1076,2025-03-30,Delhi,Paid Ads,Consumer
+1077,2026-01-20,Ahmedabad,Social Media,Consumer
+1078,2025-03-31,Mumbai,Social Media,Consumer
+1079,2025-08-14,Bengaluru,Organic Search,Consumer
+1080,2026-03-28,Mumbai,Paid Ads,SMB
+1081,2026-05-12,Delhi,Paid Ads,Consumer
+1082,2026-06-19,Bengaluru,Paid Ads,Consumer
+1083,2026-06-02,Pune,Referral,Consumer
+1084,2025-10-28,Mumbai,Paid Ads,Consumer
+1085,2025-04-19,Hyderabad,Social Media,Consumer
+1086,2026-03-30,Bengaluru,Direct,SMB
+1087,2026-03-09,Bengaluru,Social Media,Consumer
+1088,2026-06-19,Bengaluru,Social Media,Consumer
+1089,2025-12-18,Pune,Organic Search,Consumer
+1090,2025-03-18,Delhi,Organic Search,SMB
+1091,2025-09-29,Bengaluru,Organic Search,Consumer
+1092,2025-08-31,Chennai,Referral,Consumer
+1093,2026-04-01,Hyderabad,Email,Consumer
+1094,2025-07-31,Bengaluru,Organic Search,Consumer
+1095,2025-06-27,Kolkata,Organic Search,Enterprise
+1096,2025-02-13,Bengaluru,Paid Ads,Consumer
+1097,2026-03-28,Mumbai,Social Media,Consumer
+1098,2026-02-12,Delhi,Social Media,Consumer
+1099,2025-01-23,Mumbai,Referral,Consumer
+1100,2025-08-23,Bengaluru,Email,Consumer
+1101,2025-09-17,Pune,Paid Ads,Consumer
+1102,2025-09-11,Mumbai,Social Media,Consumer
+1103,2026-05-12,Chennai,Social Media,SMB
+1104,2025-03-23,Kolkata,Paid Ads,SMB
+1105,2025-06-15,Hyderabad,Email,Consumer
+1106,2025-04-08,Pune,Organic Search,Enterprise
+1107,2025-05-12,Pune,Referral,Enterprise
+1108,2026-05-05,Ahmedabad,Referral,Consumer
+1109,2026-05-23,Bengaluru,Email,Consumer
+1110,2025-01-25,Mumbai,Social Media,Consumer
+1111,2025-12-08,Delhi,Paid Ads,Consumer
+1112,2025-05-06,Delhi,Email,Consumer
+1113,2025-04-14,Mumbai,Referral,Consumer
+1114,2025-06-07,Hyderabad,Social Media,Enterprise
+1115,2025-04-15,Mumbai,Referral,Consumer
+1116,2025-09-22,Kolkata,Paid Ads,SMB
+1117,2026-06-22,Bengaluru,Social Media,Consumer
+1118,2025-11-13,Mumbai,Email,Consumer
+1119,2026-01-26,Mumbai,Paid Ads,SMB
+1120,2025-09-24,Bengaluru,Paid Ads,Consumer
+1121,2025-01-08,Bengaluru,Direct,Consumer
+1122,2025-02-15,Mumbai,Referral,Consumer
+1123,2025-05-26,Bengaluru,Email,SMB
+1124,2025-05-12,Mumbai,Paid Ads,Consumer
+1125,2026-03-30,Bengaluru,Direct,Consumer
+1126,2026-04-01,Bengaluru,Organic Search,Consumer
+1127,2026-04-07,Bengaluru,Social Media,Consumer
+1128,2025-12-11,Bengaluru,Paid Ads,Consumer
+1129,2025-10-28,Mumbai,Referral,Consumer
+1130,2025-12-17,Mumbai,Email,Consumer
+1131,2025-08-08,Bengaluru,Referral,Consumer
+1132,2025-12-28,Pune,Social Media,Consumer
+1133,2026-03-05,Ahmedabad,Paid Ads,SMB
+1134,2026-02-16,Kolkata,Social Media,Consumer
+1135,2025-11-28,Delhi,Social Media,Consumer
+1136,2025-02-01,Delhi,Organic Search,Consumer
+1137,2026-01-27,Bengaluru,Social Media,Enterprise
+1138,2025-07-17,Pune,Email,Consumer
+1139,2026-02-06,Pune,Referral,Consumer
+1140,2025-10-19,Chennai,Referral,Consumer
+1141,2026-04-21,Kolkata,Paid Ads,Consumer
+1142,2025-07-02,Delhi,Social Media,Consumer
+1143,2026-05-18,Pune,Organic Search,Consumer
+1144,2026-04-02,Chennai,Paid Ads,Consumer
+1145,2025-06-28,Bengaluru,Paid Ads,Consumer
+1146,2025-09-18,Kolkata,Organic Search,Consumer
+1147,2025-10-14,Mumbai,Organic Search,SMB
+1148,2026-02-20,Ahmedabad,Referral,Consumer
+1149,2026-01-08,Pune,Paid Ads,SMB
+1150,2026-04-06,Mumbai,Paid Ads,SMB
+1151,2025-07-19,Hyderabad,Organic Search,SMB
+1152,2025-09-30,Mumbai,Social Media,SMB
+1153,2025-08-21,Pune,Paid Ads,Consumer
+1154,2026-05-07,Chennai,Paid Ads,Consumer
+1155,2025-06-14,Hyderabad,Social Media,Consumer
+1156,2025-11-14,Chennai,Organic Search,Consumer
+1157,2025-03-06,Mumbai,Email,Consumer
+1158,2026-04-05,Bengaluru,Organic Search,Consumer
+1159,2025-07-27,Delhi,Paid Ads,Consumer
+1160,2025-07-03,Mumbai,Organic Search,Enterprise
+1161,2025-11-11,Delhi,Social Media,SMB
+1162,2025-09-27,Bengaluru,Paid Ads,Consumer
+1163,2026-04-03,Delhi,Email,Consumer
+1164,2025-10-14,Delhi,Paid Ads,Consumer
+1165,2025-10-07,Kolkata,Social Media,SMB
+1166,2025-02-26,Bengaluru,Organic Search,Consumer
+1167,2025-01-12,Kolkata,Organic Search,Consumer
+1168,2025-08-04,Delhi,Paid Ads,Consumer
+1169,2026-06-24,Bengaluru,Social Media,Consumer
+1170,2026-05-11,Delhi,Paid Ads,SMB
+1171,2025-12-06,Delhi,Direct,Enterprise
+1172,2025-12-07,Bengaluru,Referral,Consumer
+1173,2025-07-31,Delhi,Direct,Consumer
+1174,2025-04-06,Mumbai,Paid Ads,Consumer
+1175,2025-01-05,Bengaluru,Referral,Consumer
+1176,2025-07-02,Hyderabad,Social Media,Enterprise
+1177,2025-06-20,Delhi,Social Media,SMB
+1178,2025-04-14,Chennai,Direct,Consumer
+1179,2025-05-20,Bengaluru,Social Media,Consumer
+1180,2025-01-14,Ahmedabad,Email,Consumer
+1181,2025-11-25,Chennai,Referral,Consumer
+1182,2026-05-16,Ahmedabad,Organic Search,Consumer
+1183,2026-01-09,Chennai,Referral,SMB
+1184,2025-08-31,Mumbai,Paid Ads,Consumer
+1185,2025-08-15,Delhi,Email,Consumer
+1186,2025-06-16,Mumbai,Referral,SMB
+1187,2025-03-18,Chennai,Organic Search,SMB
+1188,2025-11-20,Hyderabad,Organic Search,Consumer
+1189,2025-11-02,Bengaluru,Organic Search,Consumer
+1190,2025-01-04,Kolkata,Paid Ads,Consumer
+1191,2025-08-13,Mumbai,Organic Search,SMB
+1192,2025-05-31,Hyderabad,Referral,Consumer
+1193,2025-04-02,Pune,Social Media,Consumer
+1194,2026-01-15,Mumbai,Email,Consumer
+1195,2025-10-11,Hyderabad,Paid Ads,Consumer
+1196,2025-12-09,Chennai,Social Media,Consumer
+1197,2026-01-21,Mumbai,Organic Search,SMB
+1198,2026-06-15,Delhi,Email,Consumer
+1199,2026-03-10,Bengaluru,Organic Search,Consumer
+1200,2025-12-01,Hyderabad,Organic Search,Enterprise
+1201,2026-04-20,Mumbai,Organic Search,Consumer
+1202,2025-09-15,Kolkata,Referral,Consumer
+1203,2026-06-16,Kolkata,Organic Search,Consumer
+1204,2026-02-16,Mumbai,Social Media,Consumer
+1205,2025-12-18,Bengaluru,Referral,Consumer
+1206,2026-05-03,Hyderabad,Referral,Consumer
+1207,2025-10-06,Pune,Organic Search,Consumer
+1208,2026-01-25,Delhi,Organic Search,Consumer
+1209,2025-06-03,Mumbai,Paid Ads,Consumer
+1210,2026-06-05,Mumbai,Organic Search,SMB
+1211,2025-12-03,Ahmedabad,Referral,Consumer
+1212,2026-02-27,Delhi,Paid Ads,SMB
+1213,2025-09-06,Kolkata,Paid Ads,Consumer
+1214,2026-04-14,Delhi,Organic Search,Consumer
+1215,2025-02-10,Kolkata,Social Media,Consumer
+1216,2025-03-03,Mumbai,Organic Search,Consumer
+1217,2025-10-01,Mumbai,Social Media,Consumer
+1218,2026-01-31,Kolkata,Organic Search,SMB
+1219,2026-03-13,Ahmedabad,Direct,Consumer
+1220,2025-08-26,Bengaluru,Referral,Consumer
+1221,2025-12-17,Bengaluru,Organic Search,Consumer
+1222,2025-10-26,Delhi,Organic Search,Consumer
+1223,2026-06-04,Delhi,Paid Ads,Consumer
+1224,2025-12-20,Mumbai,Organic Search,Consumer
+1225,2025-08-14,Kolkata,Organic Search,Consumer
+1226,2026-06-08,Bengaluru,Email,Consumer
+1227,2025-02-27,Pune,Social Media,Consumer
+1228,2026-06-16,Mumbai,Organic Search,Consumer
+1229,2025-03-25,Mumbai,Social Media,Consumer
+1230,2025-06-05,Hyderabad,Organic Search,Consumer
+1231,2026-03-20,Bengaluru,Direct,SMB
+1232,2026-02-01,Hyderabad,Organic Search,Consumer
+1233,2026-06-08,Mumbai,Referral,SMB
+1234,2026-02-09,Ahmedabad,Referral,Consumer
+1235,2025-12-10,Pune,Organic Search,Consumer
+1236,2025-07-07,Kolkata,Organic Search,Consumer
+1237,2025-01-03,Mumbai,Paid Ads,Consumer
+1238,2025-03-08,Bengaluru,Email,Consumer
+1239,2025-06-10,Bengaluru,Social Media,SMB
+1240,2025-01-23,Delhi,Social Media,Consumer
+1241,2025-10-02,Bengaluru,Referral,Consumer
+1242,2026-02-24,Mumbai,Email,Consumer
+1243,2026-06-05,Bengaluru,Paid Ads,Consumer
+1244,2025-09-22,Bengaluru,Social Media,SMB
+1245,2026-04-18,Bengaluru,Referral,Consumer
+1246,2026-06-17,Mumbai,Paid Ads,Consumer
+1247,2026-04-10,Bengaluru,Email,Enterprise
+1248,2025-09-09,Hyderabad,Organic Search,Enterprise
+1249,2025-06-25,Bengaluru,Organic Search,Consumer
+1250,2026-06-13,Bengaluru,Referral,Consumer
+1251,2025-05-11,Delhi,Paid Ads,SMB
+1252,2025-08-11,Pune,Organic Search,Consumer
+1253,2025-02-09,Bengaluru,Organic Search,Consumer
+1254,2026-03-05,Hyderabad,Social Media,Consumer
+1255,2025-12-17,Ahmedabad,Email,SMB
+1256,2025-02-15,Delhi,Organic Search,SMB
+1257,2025-04-30,Kolkata,Organic Search,Consumer
+1258,2025-10-27,Chennai,Paid Ads,Consumer
+1259,2025-10-19,Mumbai,Direct,Consumer
+1260,2026-03-10,Delhi,Paid Ads,Consumer
+1261,2025-05-24,Pune,Direct,SMB
+1262,2026-05-15,Ahmedabad,Email,Consumer
+1263,2025-08-29,Delhi,Paid Ads,Consumer
+1264,2026-03-21,Mumbai,Email,SMB
+1265,2025-05-09,Hyderabad,Referral,Consumer
+1266,2025-01-20,Mumbai,Social Media,SMB
+1267,2025-01-30,Pune,Paid Ads,Consumer
+1268,2025-07-21,Delhi,Email,SMB
+1269,2026-05-30,Pune,Referral,Consumer
+1270,2025-01-27,Chennai,Referral,Consumer
+1271,2025-07-19,Hyderabad,Direct,Consumer
+1272,2025-03-01,Hyderabad,Paid Ads,Consumer
+1273,2026-05-19,Pune,Referral,Consumer
+1274,2025-12-31,Chennai,Email,Consumer
+1275,2026-02-16,Chennai,Organic Search,Consumer
+1276,2026-01-21,Mumbai,Organic Search,SMB
+1277,2025-12-21,Delhi,Paid Ads,Consumer
+1278,2026-02-22,Bengaluru,Email,Consumer
+1279,2025-01-05,Chennai,Paid Ads,SMB
+1280,2026-04-13,Hyderabad,Referral,Consumer
+1281,2026-02-04,Delhi,Organic Search,SMB
+1282,2026-02-04,Mumbai,Paid Ads,Consumer
+1283,2025-08-01,Bengaluru,Social Media,Consumer
+1284,2026-03-09,Pune,Organic Search,Consumer
+1285,2025-07-26,Bengaluru,Email,SMB
+1286,2025-01-27,Mumbai,Organic Search,Consumer
+1287,2026-05-06,Kolkata,Email,Consumer
+1288,2025-05-07,Pune,Organic Search,Enterprise
+1289,2025-02-25,Mumbai,Direct,Consumer
+1290,2025-12-02,Bengaluru,Social Media,SMB
+1291,2025-05-07,Ahmedabad,Organic Search,SMB
+1292,2026-04-09,Pune,Organic Search,Enterprise
+1293,2025-08-28,Hyderabad,Organic Search,SMB
+1294,2025-01-03,Bengaluru,Social Media,Enterprise
+1295,2026-05-29,Bengaluru,Referral,Consumer
+1296,2025-10-05,Mumbai,Paid Ads,SMB
+1297,2025-05-23,Pune,Paid Ads,SMB
+1298,2026-01-01,Mumbai,Social Media,Consumer
+1299,2025-10-14,Mumbai,Social Media,Consumer
+1300,2025-01-16,Pune,Referral,Enterprise
+1301,2026-02-15,Ahmedabad,Paid Ads,Consumer
+1302,2025-08-05,Pune,Referral,Consumer
+1303,2026-01-13,Delhi,Direct,Consumer
+1304,2026-04-29,Delhi,Paid Ads,Consumer
+1305,2025-11-26,Delhi,Organic Search,SMB
+1306,2025-12-29,Bengaluru,Organic Search,Consumer
+1307,2025-05-18,Delhi,Social Media,SMB
+1308,2025-05-09,Delhi,Paid Ads,SMB
+1309,2025-08-13,Hyderabad,Direct,Consumer
+1310,2026-04-06,Kolkata,Social Media,SMB
+1311,2025-10-11,Ahmedabad,Social Media,Consumer
+1312,2025-07-07,Mumbai,Referral,SMB
+1313,2026-02-25,Bengaluru,Organic Search,Enterprise
+1314,2026-04-06,Mumbai,Email,Consumer
+1315,2026-05-03,Bengaluru,Organic Search,SMB
+1316,2025-06-11,Bengaluru,Social Media,Consumer
+1317,2026-01-19,Mumbai,Direct,Consumer
+1318,2025-11-15,Pune,Referral,SMB
+1319,2025-08-31,Delhi,Email,Consumer
+1320,2025-08-03,Kolkata,Paid Ads,Consumer
+1321,2025-03-03,Mumbai,Email,Consumer
+1322,2025-05-29,Mumbai,Social Media,Consumer
+1323,2025-10-24,Delhi,Social Media,SMB
+1324,2026-04-24,Mumbai,Organic Search,Consumer
+1325,2026-04-13,Bengaluru,Organic Search,Consumer
+1326,2025-04-12,Ahmedabad,Social Media,Consumer
+1327,2026-01-02,Bengaluru,Organic Search,SMB
+1328,2025-02-15,Mumbai,Referral,Consumer
+1329,2025-12-31,Hyderabad,Email,Consumer
+1330,2025-07-04,Delhi,Direct,Consumer
+1331,2025-08-31,Hyderabad,Organic Search,Consumer
+1332,2026-01-23,Bengaluru,Direct,Enterprise
+1333,2025-08-18,Chennai,Organic Search,Consumer
+1334,2026-03-13,Mumbai,Paid Ads,Consumer
+1335,2025-10-16,Delhi,Email,SMB
+1336,2026-06-24,Pune,Organic Search,Consumer
+1337,2025-12-11,Chennai,Organic Search,Consumer
+1338,2025-06-10,Bengaluru,Organic Search,Consumer
+1339,2026-02-23,Hyderabad,Social Media,Consumer
+1340,2025-08-09,Mumbai,Email,SMB
+1341,2025-10-16,Mumbai,Organic Search,SMB
+1342,2025-03-15,Mumbai,Organic Search,SMB
+1343,2025-03-06,Pune,Social Media,SMB
+1344,2025-11-07,Bengaluru,Organic Search,Consumer
+1345,2025-04-11,Pune,Referral,Consumer
+1346,2026-06-23,Mumbai,Direct,Consumer
+1347,2026-04-08,Chennai,Referral,Enterprise
+1348,2026-01-14,Chennai,Email,SMB
+1349,2026-02-01,Mumbai,Social Media,Consumer
+1350,2025-11-18,Mumbai,Email,SMB
+1351,2025-02-02,Mumbai,Organic Search,SMB
+1352,2025-07-31,Chennai,Organic Search,SMB
+1353,2025-09-25,Bengaluru,Social Media,SMB
+1354,2026-05-10,Delhi,Organic Search,Consumer
+1355,2025-04-29,Delhi,Email,Consumer
+1356,2025-09-26,Chennai,Referral,Consumer
+1357,2025-07-05,Delhi,Direct,Consumer
+1358,2025-03-14,Delhi,Paid Ads,Enterprise
+1359,2025-02-25,Ahmedabad,Paid Ads,Consumer
+1360,2025-07-17,Mumbai,Referral,Consumer
+1361,2025-02-14,Chennai,Organic Search,Consumer
+1362,2025-02-06,Mumbai,Social Media,Consumer
+1363,2025-07-09,Delhi,Social Media,Consumer
+1364,2025-04-20,Kolkata,Direct,Consumer
+1365,2025-10-27,Hyderabad,Referral,SMB
+1366,2025-01-10,Pune,Organic Search,Consumer
+1367,2025-06-12,Bengaluru,Paid Ads,Consumer
+1368,2025-09-02,Delhi,Social Media,Consumer
+1369,2026-06-05,Bengaluru,Organic Search,Consumer
+1370,2025-12-09,Delhi,Paid Ads,SMB
+1371,2026-04-21,Delhi,Paid Ads,SMB
+1372,2025-07-05,Bengaluru,Organic Search,Consumer
+1373,2025-08-31,Bengaluru,Social Media,Enterprise
+1374,2025-08-16,Bengaluru,Organic Search,SMB
+1375,2026-04-25,Bengaluru,Social Media,Consumer
+1376,2026-06-02,Mumbai,Organic Search,Consumer
+1377,2026-06-04,Kolkata,Referral,Consumer
+1378,2026-02-11,Hyderabad,Organic Search,SMB
+1379,2025-09-29,Mumbai,Email,Consumer
+1380,2025-10-20,Pune,Organic Search,Consumer
+1381,2026-06-14,Chennai,Social Media,SMB
+1382,2025-06-03,Bengaluru,Paid Ads,SMB
+1383,2025-07-07,Mumbai,Organic Search,Consumer
+1384,2026-04-30,Mumbai,Paid Ads,SMB
+1385,2025-07-28,Mumbai,Email,Consumer
+1386,2025-05-07,Pune,Email,SMB
+1387,2025-10-30,Ahmedabad,Paid Ads,Consumer
+1388,2025-06-25,Mumbai,Organic Search,Consumer
+1389,2026-04-27,Pune,Referral,Enterprise
+1390,2026-05-06,Mumbai,Social Media,Consumer
+1391,2025-06-15,Hyderabad,Organic Search,Consumer
+1392,2025-10-13,Pune,Referral,Consumer
+1393,2026-06-16,Bengaluru,Social Media,Consumer
+1394,2026-02-05,Mumbai,Social Media,Consumer
+1395,2025-04-27,Hyderabad,Paid Ads,Consumer
+1396,2025-11-16,Ahmedabad,Paid Ads,SMB
+1397,2025-12-01,Bengaluru,Organic Search,SMB
+1398,2025-12-19,Mumbai,Referral,Consumer
+1399,2025-01-14,Mumbai,Organic Search,Consumer
+1400,2025-06-11,Delhi,Referral,SMB
+1401,2026-04-07,Hyderabad,Referral,Consumer
+1402,2025-05-11,Chennai,Referral,Consumer
+1403,2025-06-11,Pune,Organic Search,Consumer
+1404,2025-06-24,Kolkata,Paid Ads,Consumer
+1405,2025-04-06,Chennai,Paid Ads,Consumer
+1406,2025-03-25,Bengaluru,Social Media,SMB
+1407,2025-07-07,Delhi,Email,Enterprise
+1408,2026-04-18,Bengaluru,Paid Ads,Consumer
+1409,2025-01-01,Bengaluru,Email,Consumer
+1410,2025-06-02,Kolkata,Organic Search,Consumer
+1411,2025-02-02,Pune,Paid Ads,Consumer
+1412,2025-10-31,Ahmedabad,Organic Search,SMB
+1413,2025-05-16,Delhi,Referral,Consumer
+1414,2026-03-04,Delhi,Organic Search,Enterprise
+1415,2025-11-12,Delhi,Organic Search,Consumer
+1416,2026-02-28,Mumbai,Referral,Consumer
+1417,2025-12-09,Bengaluru,Social Media,Consumer
+1418,2025-08-25,Delhi,Organic Search,Consumer
+1419,2026-04-10,Mumbai,Organic Search,SMB
+1420,2025-09-15,Kolkata,Social Media,SMB
+1421,2026-05-28,Mumbai,Paid Ads,Consumer
+1422,2026-06-22,Mumbai,Organic Search,Consumer
+1423,2025-11-15,Pune,Social Media,Consumer
+1424,2025-12-31,Mumbai,Organic Search,SMB
+1425,2025-05-19,Kolkata,Social Media,Consumer
+1426,2026-03-16,Pune,Paid Ads,Consumer
+1427,2025-12-29,Mumbai,Organic Search,Consumer
+1428,2026-05-03,Pune,Organic Search,Consumer
+1429,2025-05-25,Hyderabad,Organic Search,Consumer
+1430,2026-03-02,Pune,Organic Search,Consumer
+1431,2025-09-11,Chennai,Paid Ads,Consumer
+1432,2025-04-10,Pune,Email,Consumer
+1433,2025-04-03,Hyderabad,Email,Consumer
+1434,2025-10-31,Bengaluru,Paid Ads,SMB
+1435,2025-06-22,Pune,Social Media,Consumer
+1436,2025-02-25,Ahmedabad,Social Media,Consumer
+1437,2025-08-19,Hyderabad,Email,Consumer
+1438,2025-12-19,Hyderabad,Organic Search,Consumer
+1439,2025-06-22,Delhi,Paid Ads,SMB
+1440,2026-05-31,Pune,Paid Ads,Consumer
+1441,2026-02-25,Ahmedabad,Organic Search,Consumer
+1442,2025-10-04,Mumbai,Paid Ads,SMB
+1443,2026-05-20,Bengaluru,Email,SMB
+1444,2025-08-22,Delhi,Email,SMB
+1445,2025-03-17,Delhi,Organic Search,Consumer
+1446,2025-01-20,Hyderabad,Paid Ads,Consumer
+1447,2026-05-22,Mumbai,Paid Ads,SMB
+1448,2026-06-03,Delhi,Paid Ads,Consumer
+1449,2026-02-04,Hyderabad,Social Media,SMB
+1450,2025-02-25,Hyderabad,Organic Search,SMB
+1451,2025-06-08,Hyderabad,Email,Consumer
+1452,2025-01-23,Pune,Direct,Consumer
+1453,2025-01-28,Hyderabad,Social Media,Consumer
+1454,2025-05-13,Chennai,Social Media,Consumer
+1455,2025-11-05,Hyderabad,Social Media,Consumer
+1456,2025-02-05,Delhi,Paid Ads,SMB
+1457,2026-06-16,Hyderabad,Organic Search,Consumer
+1458,2025-09-03,Mumbai,Social Media,SMB
+1459,2025-05-23,Bengaluru,Organic Search,Consumer
+1460,2025-10-06,Delhi,Email,SMB
+1461,2026-03-03,Kolkata,Paid Ads,Consumer
+1462,2025-06-18,Hyderabad,Paid Ads,SMB
+1463,2025-01-26,Mumbai,Paid Ads,SMB
+1464,2025-01-28,Hyderabad,Direct,Consumer
+1465,2026-04-06,Bengaluru,Organic Search,Consumer
+1466,2025-03-02,Pune,Organic Search,SMB
+1467,2025-12-10,Chennai,Organic Search,Consumer
+1468,2025-07-27,Hyderabad,Social Media,SMB
+1469,2026-02-24,Hyderabad,Direct,Enterprise
+1470,2025-02-02,Bengaluru,Organic Search,SMB
+1471,2026-04-30,Delhi,Email,Consumer
+1472,2026-01-13,Chennai,Paid Ads,Consumer
+1473,2025-08-31,Pune,Social Media,Enterprise
+1474,2025-04-22,Delhi,Organic Search,Consumer
+1475,2026-06-12,Bengaluru,Paid Ads,Consumer
+1476,2025-06-13,Mumbai,Social Media,Consumer
+1477,2025-09-22,Mumbai,Social Media,SMB
+1478,2025-08-01,Mumbai,Organic Search,Consumer
+1479,2025-05-05,Bengaluru,Email,Consumer
+1480,2025-08-13,Ahmedabad,Direct,Consumer
+1481,2025-03-23,Delhi,Paid Ads,SMB
+1482,2025-01-01,Bengaluru,Social Media,Consumer
+1483,2025-06-06,Mumbai,Referral,SMB
+1484,2025-03-02,Bengaluru,Organic Search,SMB
+1485,2025-08-12,Chennai,Email,Enterprise
+1486,2026-04-11,Bengaluru,Paid Ads,SMB
+1487,2025-03-29,Pune,Referral,Consumer
+1488,2025-01-01,Chennai,Organic Search,Consumer
+1489,2025-03-01,Mumbai,Paid Ads,Consumer
+1490,2025-10-02,Hyderabad,Social Media,Enterprise
+1491,2025-05-29,Ahmedabad,Social Media,Consumer
+1492,2025-09-22,Delhi,Email,Consumer
+1493,2025-01-16,Mumbai,Direct,SMB
+1494,2025-06-29,Kolkata,Organic Search,Consumer
+1495,2025-08-10,Kolkata,Paid Ads,SMB
+1496,2025-08-21,Delhi,Paid Ads,Consumer
+1497,2025-10-25,Delhi,Paid Ads,Consumer
+1498,2026-02-26,Bengaluru,Paid Ads,Consumer
+1499,2025-09-10,Chennai,Email,Consumer
+1500,2026-03-31,Delhi,Referral,Consumer
+1501,2025-10-14,Mumbai,Organic Search,SMB
+1502,2025-05-21,Pune,Paid Ads,Consumer
+1503,2025-05-04,Ahmedabad,Social Media,Consumer
+1504,2025-06-24,Chennai,Paid Ads,SMB
+1505,2025-11-19,Bengaluru,Organic Search,SMB
+1506,2025-05-11,Mumbai,Paid Ads,Consumer
+1507,2026-05-09,Ahmedabad,Paid Ads,Enterprise
+1508,2025-09-17,Kolkata,Organic Search,Consumer
+1509,2026-04-12,Delhi,Referral,Consumer
+1510,2026-01-04,Hyderabad,Paid Ads,Consumer
+1511,2025-06-30,Delhi,Social Media,SMB
+1512,2025-05-04,Delhi,Social Media,Consumer
+1513,2026-02-06,Mumbai,Email,Consumer
+1514,2025-06-28,Mumbai,Organic Search,SMB
+1515,2025-05-14,Bengaluru,Organic Search,Consumer
+1516,2026-05-18,Chennai,Paid Ads,Consumer
+1517,2025-09-18,Mumbai,Paid Ads,SMB
+1518,2025-01-27,Bengaluru,Paid Ads,Consumer
+1519,2025-09-25,Delhi,Referral,Consumer
+1520,2025-09-06,Bengaluru,Organic Search,Consumer
+1521,2026-04-12,Mumbai,Organic Search,Enterprise
+1522,2026-01-20,Hyderabad,Paid Ads,Consumer
+1523,2025-04-14,Bengaluru,Referral,Consumer
+1524,2025-03-23,Hyderabad,Email,Consumer
+1525,2025-11-22,Kolkata,Referral,Consumer
+1526,2025-01-26,Mumbai,Social Media,Enterprise
+1527,2025-06-22,Kolkata,Referral,Consumer
+1528,2025-03-16,Kolkata,Referral,Consumer
+1529,2025-01-12,Chennai,Organic Search,Consumer
+1530,2026-05-12,Hyderabad,Social Media,Consumer
+1531,2025-02-18,Hyderabad,Referral,Consumer
+1532,2025-01-06,Hyderabad,Paid Ads,Enterprise
+1533,2026-05-19,Pune,Social Media,SMB
+1534,2025-04-12,Mumbai,Paid Ads,Consumer
+1535,2026-03-17,Ahmedabad,Social Media,Consumer
+1536,2025-01-17,Hyderabad,Organic Search,Consumer
+1537,2025-03-24,Chennai,Social Media,Consumer
+1538,2025-03-01,Bengaluru,Email,Consumer
+1539,2026-01-17,Mumbai,Organic Search,Consumer
+1540,2025-12-01,Delhi,Paid Ads,SMB
+1541,2025-09-14,Delhi,Organic Search,SMB
+1542,2025-05-11,Delhi,Organic Search,Consumer
+1543,2025-02-17,Bengaluru,Direct,Enterprise
+1544,2025-11-04,Bengaluru,Paid Ads,Consumer
+1545,2025-05-05,Delhi,Paid Ads,Consumer
+1546,2025-11-15,Bengaluru,Paid Ads,SMB
+1547,2026-01-07,Ahmedabad,Direct,Consumer
+1548,2026-04-04,Mumbai,Organic Search,Consumer
+1549,2025-09-24,Bengaluru,Referral,SMB
+1550,2025-01-03,Bengaluru,Paid Ads,Consumer
+1551,2025-06-01,Delhi,Organic Search,SMB
+1552,2026-04-06,Delhi,Referral,Consumer
+1553,2025-10-15,Hyderabad,Organic Search,SMB
+1554,2025-12-01,Ahmedabad,Social Media,Consumer
+1555,2025-09-05,Bengaluru,Organic Search,Consumer
+1556,2025-03-29,Pune,Referral,Consumer
+1557,2026-04-30,Mumbai,Referral,SMB
+1558,2026-02-22,Bengaluru,Referral,Consumer
+1559,2026-06-22,Delhi,Organic Search,SMB
+1560,2026-04-07,Mumbai,Referral,Consumer
+1561,2025-06-07,Hyderabad,Direct,Consumer
+1562,2025-05-18,Hyderabad,Organic Search,Consumer
+1563,2025-05-15,Pune,Paid Ads,Consumer
+1564,2026-05-12,Delhi,Email,Enterprise
+1565,2025-10-28,Hyderabad,Organic Search,Consumer
+1566,2025-09-03,Delhi,Social Media,SMB
+1567,2026-06-07,Mumbai,Referral,Consumer
+1568,2025-11-22,Mumbai,Organic Search,Consumer
+1569,2026-05-07,Hyderabad,Social Media,Consumer
+1570,2026-06-16,Ahmedabad,Social Media,SMB
+1571,2025-02-12,Mumbai,Paid Ads,SMB
+1572,2025-07-15,Delhi,Email,Consumer
+1573,2026-02-01,Pune,Organic Search,Consumer
+1574,2026-03-16,Chennai,Paid Ads,Consumer
+1575,2025-03-22,Delhi,Email,Consumer
+1576,2025-06-21,Hyderabad,Organic Search,Consumer
+1577,2025-10-24,Pune,Email,Consumer
+1578,2026-03-08,Chennai,Organic Search,SMB
+1579,2025-03-03,Mumbai,Paid Ads,Enterprise
+1580,2025-11-21,Kolkata,Organic Search,Enterprise
+1581,2025-06-10,Mumbai,Social Media,SMB
+1582,2025-04-27,Chennai,Referral,Consumer
+1583,2025-10-06,Mumbai,Email,SMB
+1584,2025-08-12,Mumbai,Direct,Consumer
+1585,2025-12-10,Mumbai,Social Media,Consumer
+1586,2025-06-21,Delhi,Referral,Consumer
+1587,2026-03-21,Bengaluru,Social Media,Consumer
+1588,2025-02-12,Mumbai,Email,Enterprise
+1589,2026-04-11,Delhi,Social Media,SMB
+1590,2025-01-17,Delhi,Email,Consumer
+1591,2026-02-02,Pune,Organic Search,Consumer
+1592,2025-07-07,Kolkata,Paid Ads,SMB
+1593,2025-07-27,Hyderabad,Referral,Consumer
+1594,2025-01-11,Mumbai,Organic Search,SMB
+1595,2026-01-15,Bengaluru,Organic Search,Enterprise
+1596,2025-03-31,Kolkata,Direct,Consumer
+1597,2025-12-22,Mumbai,Paid Ads,Consumer
+1598,2026-01-27,Delhi,Organic Search,Consumer
+1599,2026-04-02,Ahmedabad,Paid Ads,Consumer
+1600,2026-01-18,Ahmedabad,Paid Ads,Consumer
+1601,2025-06-12,Delhi,Social Media,Consumer
+1602,2026-02-03,Hyderabad,Direct,Consumer
+1603,2026-03-23,Delhi,Direct,Consumer
+1604,2025-06-21,Pune,Social Media,Consumer
+1605,2025-03-09,Mumbai,Referral,SMB
+1606,2026-04-26,Mumbai,Paid Ads,Consumer
+1607,2025-03-21,Hyderabad,Email,SMB
+1608,2025-11-17,Bengaluru,Organic Search,Consumer
+1609,2025-05-08,Hyderabad,Organic Search,Consumer
+1610,2025-03-10,Bengaluru,Direct,Consumer
+1611,2026-02-24,Kolkata,Email,SMB
+1612,2025-03-19,Chennai,Paid Ads,Consumer
+1613,2025-12-28,Delhi,Social Media,Consumer
+1614,2026-01-10,Pune,Paid Ads,Consumer
+1615,2025-02-02,Bengaluru,Paid Ads,Enterprise
+1616,2025-04-04,Delhi,Paid Ads,Consumer
+1617,2026-03-05,Mumbai,Organic Search,Consumer
+1618,2025-10-01,Chennai,Social Media,SMB
+1619,2025-03-07,Chennai,Paid Ads,Consumer
+1620,2026-06-20,Kolkata,Social Media,Consumer
+1621,2025-05-24,Kolkata,Organic Search,SMB
+1622,2025-01-03,Ahmedabad,Direct,Consumer
+1623,2026-05-15,Bengaluru,Social Media,Consumer
+1624,2025-01-09,Kolkata,Email,Consumer
+1625,2025-10-26,Hyderabad,Organic Search,Consumer
+1626,2026-06-21,Delhi,Social Media,SMB
+1627,2025-11-09,Hyderabad,Email,Consumer
+1628,2025-11-12,Bengaluru,Paid Ads,Consumer
+1629,2025-07-29,Bengaluru,Organic Search,Consumer
+1630,2025-03-10,Bengaluru,Paid Ads,SMB
+1631,2025-11-06,Mumbai,Paid Ads,Consumer
+1632,2026-04-30,Delhi,Paid Ads,Consumer
+1633,2025-02-19,Kolkata,Paid Ads,SMB
+1634,2026-04-21,Hyderabad,Paid Ads,Consumer
+1635,2025-08-13,Delhi,Social Media,SMB
+1636,2025-10-17,Delhi,Organic Search,Consumer
+1637,2025-03-31,Delhi,Paid Ads,Consumer
+1638,2025-12-02,Bengaluru,Referral,SMB
+1639,2025-04-09,Chennai,Organic Search,SMB
+1640,2025-05-28,Mumbai,Organic Search,Consumer
+1641,2026-01-25,Pune,Organic Search,Consumer
+1642,2025-01-28,Pune,Organic Search,SMB
+1643,2025-08-30,Hyderabad,Paid Ads,Consumer
+1644,2025-11-18,Chennai,Organic Search,Consumer
+1645,2025-03-13,Bengaluru,Paid Ads,Consumer
+1646,2025-06-09,Kolkata,Direct,Consumer
+1647,2025-07-05,Pune,Email,Consumer
+1648,2025-12-25,Chennai,Organic Search,Consumer
+1649,2026-06-12,Hyderabad,Paid Ads,SMB
+1650,2026-03-28,Chennai,Paid Ads,Consumer
+1651,2025-04-13,Ahmedabad,Email,Consumer
+1652,2025-01-10,Delhi,Referral,Enterprise
+1653,2025-01-29,Chennai,Organic Search,Consumer
+1654,2025-11-18,Pune,Organic Search,Consumer
+1655,2025-03-26,Delhi,Paid Ads,Consumer
+1656,2025-05-05,Kolkata,Email,Consumer
+1657,2026-04-03,Delhi,Email,Consumer
+1658,2026-04-17,Hyderabad,Organic Search,Enterprise
+1659,2026-03-30,Mumbai,Social Media,SMB
+1660,2025-05-17,Bengaluru,Organic Search,Consumer
+1661,2025-12-01,Chennai,Referral,Consumer
+1662,2025-11-26,Delhi,Email,SMB
+1663,2025-04-11,Delhi,Paid Ads,Consumer
+1664,2025-10-26,Bengaluru,Organic Search,SMB
+1665,2025-10-11,Delhi,Social Media,Consumer
+1666,2025-08-02,Chennai,Paid Ads,SMB
+1667,2026-02-10,Kolkata,Email,SMB
+1668,2026-01-01,Mumbai,Paid Ads,Consumer
+1669,2025-10-15,Hyderabad,Email,Consumer
+1670,2026-01-27,Delhi,Paid Ads,SMB
+1671,2026-02-17,Hyderabad,Organic Search,Consumer
+1672,2025-11-03,Delhi,Paid Ads,Consumer
+1673,2025-05-25,Delhi,Organic Search,Consumer
+1674,2026-02-14,Delhi,Paid Ads,Consumer
+1675,2026-01-23,Hyderabad,Social Media,SMB
+1676,2026-06-16,Delhi,Organic Search,Consumer
+1677,2025-03-22,Delhi,Organic Search,Consumer
+1678,2025-08-15,Chennai,Organic Search,SMB
+1679,2026-05-15,Pune,Organic Search,Consumer
+1680,2025-10-05,Bengaluru,Email,Consumer
+1681,2026-05-25,Chennai,Direct,Consumer
+1682,2025-01-07,Chennai,Organic Search,SMB
+1683,2025-01-19,Mumbai,Referral,Consumer
+1684,2026-03-06,Hyderabad,Referral,SMB
+1685,2025-07-13,Bengaluru,Direct,Consumer
+1686,2025-10-08,Pune,Paid Ads,Consumer
+1687,2025-08-20,Bengaluru,Paid Ads,Enterprise
+1688,2025-08-09,Hyderabad,Paid Ads,SMB
+1689,2026-05-23,Bengaluru,Email,Consumer
+1690,2025-02-20,Delhi,Referral,Consumer
+1691,2026-02-21,Ahmedabad,Paid Ads,Consumer
+1692,2026-04-26,Bengaluru,Organic Search,Consumer
+1693,2025-12-22,Kolkata,Referral,SMB
+1694,2025-08-02,Ahmedabad,Email,SMB
+1695,2025-03-28,Kolkata,Paid Ads,Consumer
+1696,2026-01-04,Mumbai,Social Media,Consumer
+1697,2025-09-11,Chennai,Paid Ads,Consumer
+1698,2025-03-22,Mumbai,Paid Ads,Consumer
+1699,2025-07-14,Delhi,Social Media,SMB
+1700,2026-06-04,Kolkata,Referral,Consumer
+1701,2025-05-24,Pune,Direct,Consumer
+1702,2025-04-07,Delhi,Paid Ads,Consumer
+1703,2026-01-04,Bengaluru,Paid Ads,Enterprise
+1704,2025-04-18,Chennai,Paid Ads,Consumer
+1705,2026-05-12,Pune,Organic Search,Consumer
+1706,2026-04-09,Delhi,Paid Ads,Consumer
+1707,2026-06-16,Kolkata,Organic Search,Consumer
+1708,2026-05-08,Bengaluru,Paid Ads,Consumer
+1709,2025-05-12,Mumbai,Organic Search,Consumer
+1710,2025-04-25,Hyderabad,Paid Ads,Consumer
+1711,2025-07-05,Ahmedabad,Referral,Consumer
+1712,2025-09-11,Bengaluru,Organic Search,SMB
+1713,2026-04-21,Bengaluru,Social Media,Consumer
+1714,2026-02-01,Mumbai,Email,Consumer
+1715,2025-12-14,Chennai,Social Media,Consumer
+1716,2026-04-20,Bengaluru,Organic Search,SMB
+1717,2025-12-15,Delhi,Paid Ads,SMB
+1718,2025-07-24,Ahmedabad,Social Media,SMB
+1719,2025-08-12,Mumbai,Social Media,Consumer
+1720,2025-10-07,Delhi,Organic Search,Consumer
+1721,2025-02-17,Delhi,Paid Ads,Consumer
+1722,2026-02-05,Chennai,Social Media,Consumer
+1723,2025-12-19,Bengaluru,Paid Ads,Consumer
+1724,2026-01-30,Delhi,Social Media,Consumer
+1725,2025-10-16,Mumbai,Organic Search,Consumer
+1726,2026-02-27,Pune,Paid Ads,Consumer
+1727,2026-05-28,Chennai,Referral,Consumer
+1728,2025-11-04,Mumbai,Organic Search,Consumer
+1729,2025-08-28,Delhi,Social Media,SMB
+1730,2025-02-26,Kolkata,Paid Ads,Consumer
+1731,2026-02-25,Mumbai,Paid Ads,SMB
+1732,2026-05-04,Bengaluru,Email,Consumer
+1733,2026-01-13,Delhi,Paid Ads,SMB
+1734,2026-04-13,Bengaluru,Organic Search,SMB
+1735,2026-04-11,Bengaluru,Email,Consumer
+1736,2026-03-07,Delhi,Referral,Enterprise
+1737,2025-09-29,Mumbai,Referral,Consumer
+1738,2025-02-23,Delhi,Organic Search,Consumer
+1739,2025-01-02,Pune,Organic Search,SMB
+1740,2025-04-21,Hyderabad,Social Media,Consumer
+1741,2025-08-21,Mumbai,Organic Search,Consumer
+1742,2026-02-06,Chennai,Organic Search,Consumer
+1743,2025-09-04,Mumbai,Referral,Consumer
+1744,2025-01-13,Pune,Paid Ads,Consumer
+1745,2025-04-24,Bengaluru,Organic Search,Consumer
+1746,2026-06-13,Chennai,Organic Search,Consumer
+1747,2026-06-18,Bengaluru,Paid Ads,Consumer
+1748,2025-07-23,Mumbai,Social Media,Consumer
+1749,2026-03-11,Delhi,Email,Consumer
+1750,2026-01-24,Mumbai,Organic Search,SMB
+1751,2026-05-18,Bengaluru,Organic Search,Consumer
+1752,2026-04-25,Pune,Social Media,Consumer
+1753,2025-12-06,Chennai,Paid Ads,SMB
+1754,2025-08-02,Mumbai,Paid Ads,SMB
+1755,2025-12-05,Kolkata,Direct,Consumer
+1756,2025-06-22,Chennai,Social Media,Consumer
+1757,2025-07-07,Chennai,Paid Ads,SMB
+1758,2025-11-25,Pune,Direct,SMB
+1759,2025-11-05,Hyderabad,Organic Search,Consumer
+1760,2025-11-10,Delhi,Direct,Consumer
+1761,2025-07-27,Hyderabad,Social Media,Consumer
+1762,2025-08-09,Kolkata,Social Media,Consumer
+1763,2025-01-06,Mumbai,Direct,SMB
+1764,2025-11-21,Bengaluru,Social Media,Consumer
+1765,2025-11-07,Mumbai,Paid Ads,Consumer
+1766,2026-05-21,Ahmedabad,Paid Ads,Consumer
+1767,2025-09-30,Delhi,Social Media,SMB
+1768,2025-09-10,Hyderabad,Social Media,Consumer
+1769,2025-02-06,Chennai,Organic Search,SMB
+1770,2025-04-17,Ahmedabad,Referral,Consumer
+1771,2025-07-02,Mumbai,Social Media,Consumer
+1772,2025-07-23,Chennai,Paid Ads,Consumer
+1773,2025-07-15,Kolkata,Organic Search,Consumer
+1774,2025-08-01,Mumbai,Paid Ads,Enterprise
+1775,2026-02-20,Pune,Organic Search,Consumer
+1776,2025-03-12,Bengaluru,Organic Search,Consumer
+1777,2025-06-29,Hyderabad,Paid Ads,Consumer
+1778,2025-03-29,Delhi,Organic Search,Consumer
+1779,2025-06-16,Bengaluru,Paid Ads,Consumer
+1780,2026-01-05,Mumbai,Social Media,SMB
+1781,2025-01-26,Mumbai,Paid Ads,Consumer
+1782,2025-07-03,Mumbai,Direct,Consumer
+1783,2025-01-13,Hyderabad,Email,Consumer
+1784,2026-05-31,Bengaluru,Social Media,Consumer
+1785,2026-01-28,Bengaluru,Direct,Consumer
+1786,2025-05-12,Pune,Email,Consumer
+1787,2025-04-18,Pune,Paid Ads,Consumer
+1788,2025-02-23,Delhi,Referral,SMB
+1789,2025-09-13,Kolkata,Organic Search,SMB
+1790,2026-02-11,Bengaluru,Referral,SMB
+1791,2025-11-12,Chennai,Paid Ads,Consumer
+1792,2026-04-21,Mumbai,Organic Search,Consumer
+1793,2025-07-05,Pune,Paid Ads,SMB
+1794,2025-05-31,Ahmedabad,Direct,Consumer
+1795,2025-09-16,Chennai,Paid Ads,Consumer
+1796,2025-04-20,Hyderabad,Organic Search,Consumer
+1797,2026-06-11,Hyderabad,Organic Search,SMB
+1798,2025-04-11,Bengaluru,Paid Ads,Consumer
+1799,2025-09-16,Hyderabad,Email,Consumer
+1800,2025-10-09,Pune,Referral,Consumer
+1801,2025-01-31,Ahmedabad,Paid Ads,Consumer
+1802,2025-09-10,Delhi,Organic Search,Consumer
+1803,2025-09-03,Mumbai,Organic Search,Consumer
+1804,2025-05-21,Hyderabad,Paid Ads,Consumer
+1805,2025-03-11,Mumbai,Email,SMB
+1806,2025-01-25,Bengaluru,Referral,SMB
+1807,2025-01-05,Bengaluru,Paid Ads,Consumer
+1808,2025-09-18,Pune,Social Media,Enterprise
+1809,2025-02-18,Mumbai,Paid Ads,Consumer
+1810,2026-06-03,Mumbai,Social Media,SMB
+1811,2025-05-13,Mumbai,Social Media,Consumer
+1812,2025-12-19,Kolkata,Referral,Consumer
+1813,2025-12-30,Pune,Social Media,Consumer
+1814,2025-09-25,Mumbai,Direct,Consumer
+1815,2026-04-23,Mumbai,Paid Ads,Consumer
+1816,2025-03-01,Delhi,Organic Search,Consumer
+1817,2025-05-07,Bengaluru,Organic Search,Consumer
+1818,2025-05-17,Hyderabad,Social Media,Consumer
+1819,2025-03-15,Delhi,Social Media,Consumer
+1820,2025-06-09,Kolkata,Social Media,Enterprise
+1821,2025-06-18,Bengaluru,Referral,Consumer
+1822,2026-02-17,Hyderabad,Paid Ads,Enterprise
+1823,2025-06-12,Mumbai,Social Media,Consumer
+1824,2026-04-19,Ahmedabad,Referral,Consumer
+1825,2026-02-22,Ahmedabad,Paid Ads,Consumer
+1826,2026-05-02,Pune,Paid Ads,Consumer
+1827,2025-02-26,Delhi,Organic Search,Consumer
+1828,2026-06-16,Bengaluru,Paid Ads,SMB
+1829,2025-11-28,Chennai,Referral,Consumer
+1830,2026-06-15,Pune,Email,SMB
+1831,2025-07-11,Bengaluru,Social Media,Consumer
+1832,2026-05-30,Delhi,Paid Ads,Consumer
+1833,2025-11-14,Delhi,Referral,Consumer
+1834,2025-02-08,Chennai,Referral,Enterprise
+1835,2025-08-10,Pune,Paid Ads,Consumer
+1836,2025-03-16,Hyderabad,Email,Consumer
+1837,2026-05-24,Hyderabad,Organic Search,Consumer
+1838,2025-06-14,Bengaluru,Organic Search,Consumer
+1839,2025-05-01,Bengaluru,Organic Search,Enterprise
+1840,2025-10-26,Mumbai,Organic Search,SMB
+1841,2025-08-18,Chennai,Email,SMB
+1842,2025-02-22,Delhi,Paid Ads,Enterprise
+1843,2026-03-17,Delhi,Paid Ads,SMB
+1844,2026-04-02,Bengaluru,Paid Ads,Consumer
+1845,2026-02-06,Bengaluru,Paid Ads,Consumer
+1846,2025-11-30,Hyderabad,Paid Ads,Consumer
+1847,2025-08-06,Bengaluru,Organic Search,Consumer
+1848,2025-10-20,Mumbai,Social Media,Consumer
+1849,2025-10-09,Pune,Organic Search,Consumer
+1850,2025-03-31,Bengaluru,Referral,Enterprise
+1851,2025-02-14,Bengaluru,Organic Search,Enterprise
+1852,2025-05-17,Delhi,Referral,Consumer
+1853,2025-09-03,Chennai,Referral,SMB
+1854,2025-03-28,Bengaluru,Organic Search,Consumer
+1855,2025-02-27,Pune,Organic Search,Consumer
+1856,2026-04-06,Kolkata,Direct,Consumer
+1857,2025-07-22,Hyderabad,Paid Ads,Consumer
+1858,2025-11-12,Delhi,Social Media,Consumer
+1859,2025-10-10,Pune,Organic Search,Consumer
+1860,2026-02-01,Delhi,Paid Ads,Consumer
+1861,2026-02-04,Delhi,Social Media,Consumer
+1862,2025-06-09,Delhi,Email,SMB
+1863,2026-04-03,Bengaluru,Paid Ads,Consumer
+1864,2025-07-20,Mumbai,Referral,Consumer
+1865,2026-03-28,Delhi,Social Media,Consumer
+1866,2025-08-07,Mumbai,Organic Search,Consumer
+1867,2025-03-01,Delhi,Paid Ads,Consumer
+1868,2026-02-15,Delhi,Organic Search,Consumer
+1869,2025-01-17,Kolkata,Paid Ads,Consumer
+1870,2026-02-22,Mumbai,Social Media,Consumer
+1871,2025-01-24,Hyderabad,Paid Ads,SMB
+1872,2025-04-22,Delhi,Organic Search,Consumer
+1873,2025-11-22,Mumbai,Referral,Consumer
+1874,2026-05-24,Bengaluru,Social Media,Consumer
+1875,2025-08-09,Mumbai,Social Media,Consumer
+1876,2025-03-07,Bengaluru,Social Media,Consumer
+1877,2025-05-06,Bengaluru,Organic Search,Consumer
+1878,2026-04-29,Delhi,Referral,Consumer
+1879,2026-01-28,Delhi,Paid Ads,Consumer
+1880,2025-02-24,Mumbai,Paid Ads,Consumer
+1881,2025-07-27,Mumbai,Organic Search,Consumer
+1882,2025-05-23,Mumbai,Social Media,Consumer
+1883,2025-04-07,Delhi,Social Media,Consumer
+1884,2026-04-03,Bengaluru,Paid Ads,SMB
+1885,2025-11-30,Delhi,Email,Enterprise
+1886,2025-04-07,Bengaluru,Email,Enterprise
+1887,2025-12-18,Mumbai,Organic Search,Consumer
+1888,2025-08-12,Ahmedabad,Referral,Consumer
+1889,2025-02-03,Mumbai,Paid Ads,Consumer
+1890,2025-08-31,Mumbai,Direct,Consumer
+1891,2025-04-11,Mumbai,Organic Search,Consumer
+1892,2025-05-13,Ahmedabad,Paid Ads,Consumer
+1893,2026-04-20,Hyderabad,Paid Ads,Consumer
+1894,2026-01-19,Hyderabad,Paid Ads,Consumer
+1895,2025-03-14,Ahmedabad,Referral,Consumer
+1896,2026-04-05,Mumbai,Paid Ads,Consumer
+1897,2025-11-07,Ahmedabad,Organic Search,Enterprise
+1898,2026-04-18,Bengaluru,Social Media,Consumer
+1899,2026-02-08,Hyderabad,Email,Consumer
+1900,2025-07-03,Delhi,Referral,Enterprise
+1901,2025-10-16,Bengaluru,Paid Ads,Consumer
+1902,2025-10-14,Kolkata,Paid Ads,Consumer
+1903,2026-01-24,Mumbai,Organic Search,SMB
+1904,2025-05-15,Ahmedabad,Email,Consumer
+1905,2025-06-29,Bengaluru,Referral,Consumer
+1906,2025-05-13,Hyderabad,Social Media,SMB
+1907,2025-06-09,Ahmedabad,Email,SMB
+1908,2025-03-29,Mumbai,Organic Search,SMB
+1909,2025-01-20,Kolkata,Referral,Enterprise
+1910,2026-05-23,Hyderabad,Organic Search,Consumer
+1911,2025-02-10,Pune,Organic Search,SMB
+1912,2026-04-25,Mumbai,Paid Ads,Consumer
+1913,2025-01-02,Delhi,Paid Ads,Consumer
+1914,2026-02-24,Hyderabad,Direct,SMB
+1915,2025-06-27,Delhi,Paid Ads,SMB
+1916,2025-10-07,Mumbai,Email,SMB
+1917,2025-06-02,Bengaluru,Referral,Consumer
+1918,2025-09-22,Chennai,Social Media,Consumer
+1919,2025-09-01,Mumbai,Direct,Consumer
+1920,2025-10-14,Pune,Paid Ads,Consumer
+1921,2025-08-01,Ahmedabad,Paid Ads,SMB
+1922,2025-10-17,Mumbai,Organic Search,SMB
+1923,2026-03-22,Mumbai,Paid Ads,Consumer
+1924,2025-08-23,Hyderabad,Email,Consumer
+1925,2025-07-15,Mumbai,Paid Ads,Consumer
+1926,2025-03-13,Hyderabad,Paid Ads,Consumer
+1927,2025-07-14,Pune,Organic Search,Consumer
+1928,2025-03-09,Hyderabad,Paid Ads,SMB
+1929,2025-04-09,Bengaluru,Referral,Consumer
+1930,2026-05-30,Pune,Paid Ads,Enterprise
+1931,2025-02-18,Hyderabad,Referral,Consumer
+1932,2025-09-18,Bengaluru,Social Media,SMB
+1933,2026-03-27,Hyderabad,Referral,Consumer
+1934,2026-05-30,Kolkata,Organic Search,SMB
+1935,2025-03-21,Hyderabad,Social Media,Consumer
+1936,2025-03-30,Delhi,Organic Search,SMB
+1937,2025-07-21,Bengaluru,Paid Ads,SMB
+1938,2025-10-27,Mumbai,Referral,Consumer
+1939,2026-06-03,Bengaluru,Social Media,Consumer
+1940,2025-04-23,Mumbai,Organic Search,Consumer
+1941,2025-03-30,Ahmedabad,Email,SMB
+1942,2025-05-17,Bengaluru,Organic Search,Consumer
+1943,2026-04-18,Chennai,Social Media,Consumer
+1944,2025-01-17,Mumbai,Direct,Consumer
+1945,2025-07-25,Bengaluru,Social Media,Consumer
+1946,2025-03-06,Delhi,Referral,SMB
+1947,2025-03-26,Bengaluru,Social Media,SMB
+1948,2026-05-11,Chennai,Referral,SMB
+1949,2025-01-01,Ahmedabad,Social Media,SMB
+1950,2025-06-23,Kolkata,Referral,SMB
+1951,2026-05-10,Mumbai,Organic Search,Consumer
+1952,2025-11-25,Pune,Referral,Enterprise
+1953,2025-02-08,Mumbai,Organic Search,Consumer
+1954,2025-09-09,Kolkata,Direct,Consumer
+1955,2026-06-09,Delhi,Organic Search,SMB
+1956,2025-08-05,Bengaluru,Organic Search,Consumer
+1957,2025-10-13,Mumbai,Email,Consumer
+1958,2025-10-15,Mumbai,Organic Search,Consumer
+1959,2025-12-23,Bengaluru,Paid Ads,Consumer
+1960,2025-04-12,Kolkata,Referral,SMB
+1961,2026-03-30,Chennai,Organic Search,Consumer
+1962,2026-06-18,Ahmedabad,Organic Search,Consumer
+1963,2025-03-18,Mumbai,Paid Ads,Consumer
+1964,2026-03-18,Hyderabad,Organic Search,Consumer
+1965,2026-03-18,Bengaluru,Organic Search,Consumer
+1966,2026-02-05,Delhi,Organic Search,Consumer
+1967,2025-07-20,Bengaluru,Paid Ads,Consumer
+1968,2025-09-11,Bengaluru,Paid Ads,Consumer
+1969,2026-03-30,Hyderabad,Organic Search,Consumer
+1970,2025-03-24,Mumbai,Social Media,Consumer
+1971,2026-03-24,Delhi,Social Media,SMB
+1972,2026-05-13,Hyderabad,Organic Search,Consumer
+1973,2026-01-04,Mumbai,Paid Ads,Consumer
+1974,2025-07-04,Kolkata,Email,Enterprise
+1975,2025-10-29,Delhi,Social Media,Consumer
+1976,2025-01-28,Chennai,Paid Ads,Consumer
+1977,2026-05-19,Hyderabad,Paid Ads,SMB
+1978,2025-07-04,Pune,Organic Search,Consumer
+1979,2025-01-31,Pune,Email,SMB
+1980,2026-03-06,Kolkata,Email,SMB
+1981,2025-12-22,Hyderabad,Email,Enterprise
+1982,2025-12-03,Bengaluru,Organic Search,Enterprise
+1983,2025-01-30,Mumbai,Paid Ads,Consumer
+1984,2026-02-10,Hyderabad,Organic Search,SMB
+1985,2025-12-11,Mumbai,Paid Ads,Consumer
+1986,2026-03-05,Bengaluru,Paid Ads,Consumer
+1987,2026-03-23,Mumbai,Social Media,Consumer
+1988,2025-04-25,Delhi,Organic Search,Consumer
+1989,2025-04-24,Mumbai,Email,Consumer
+1990,2026-05-14,Hyderabad,Organic Search,Consumer
+1991,2025-10-14,Chennai,Organic Search,Consumer
+1992,2025-08-25,Chennai,Email,Consumer
+1993,2025-06-05,Bengaluru,Referral,SMB
+1994,2025-12-12,Delhi,Paid Ads,Consumer
+1995,2026-02-12,Hyderabad,Social Media,SMB
+1996,2025-01-02,Delhi,Organic Search,SMB
+1997,2025-10-26,Hyderabad,Organic Search,SMB
+1998,2026-06-21,Bengaluru,Paid Ads,Consumer
+1999,2025-06-01,Ahmedabad,Paid Ads,SMB
+2000,2025-06-01,Mumbai,Social Media,SMB

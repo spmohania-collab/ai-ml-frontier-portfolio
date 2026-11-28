@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "datasetReference": {
+    "byPath": {
+      "path": "../Executive_Sales_Dashboard.Dataset"
+    },
+    "byConnection": null
+  }
+}
