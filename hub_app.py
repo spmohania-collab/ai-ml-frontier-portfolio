@@ -1,7 +1,7 @@
 from __future__ import annotations
 
-import ast
-import math
+import json
+import subprocess
 import time
 from pathlib import Path
 
@@ -13,13 +13,14 @@ import streamlit as st
 
 st.set_page_config(
     page_title="AI/ML Frontier Portfolio — Master Hub",
-    page_icon="🚀",
+    page_icon="🛰️",
     layout="wide",
 )
 
 REPO_ROOT = Path(__file__).resolve().parent
 GITHUB_BASE = "https://github.com/spmohania-collab/ai-ml-frontier-portfolio/tree/main"
 
+# ─── Projects Catalog ──────────────────────────────────────────────
 PROJECTS = [
     {"port": "8501", "folder": "biz_sql_analytics_studio", "pillar": "Core AI/ML", "title": "Business Data Analyst & SQL Studio", "stack": "sqlite3, pandas, plotly"},
     {"port": "8502", "folder": "ab_testing_studio", "pillar": "Core AI/ML", "title": "A/B Testing & Experimentation Studio", "stack": "scipy, pandas, plotly"},
@@ -59,67 +60,96 @@ PROJECTS = [
     {"port": "8537", "folder": "enterprise_webhook_deploy_lab", "pillar": "Enterprise Scale", "title": "Enterprise Webhook DAG & VPS Deploy Studio", "stack": "fastapi, sqlite3, nginx, docker"},
 ]
 
+PILLARS = ["All", "Core AI/ML", "Deep Learning & RL", "Frontier Macro-Pillars", "Enterprise Scale"]
 
-# ---------------------------------------------------------------------------
-# Sidebar Navigation
-# ---------------------------------------------------------------------------
-DEMO_PAGES = [
-    "🏠 Overview & 30+ Project Explorer",
-    "🤖 Enterprise Agent Ops (LangGraph + Qdrant)",
-    "🌍 Embodied Neural World Model",
-    "🦾 VLA Robotics Simulator",
-    "🧬 Recursive Self-Improvement Lab",
-    "⚡ High-Throughput PagedAttention Simulator",
-    "🔗 Enterprise Webhook & VPS Generator",
-    "🕸️ Hybrid / GraphRAG Explorer",
-    "⚖️ DPO / GRPO Alignment Simulator",
-]
-
+# ─── Sidebars ─────────────────────────────────────────────────────
 with st.sidebar:
-    st.title("🚀 Master Portfolio Hub")
-    st.caption("Cloud-Deployable Multi-Module Launcher")
-    active_page = st.radio("Navigate Studio", options=DEMO_PAGES, index=0)
+    st.title("🛰️ Master Portfolio Hub")
+    st.caption("Cloud-Deployable Multi‑Module Launcher")
+
+    # ── Navigation: Overview or Demo ──────────────────────────────
+    demo_mode = st.checkbox("Run Live Interactive Demos", value=True)
+    if demo_mode:
+        page = st.radio(
+            "Navigate Studio",
+            options=[
+                "Overview & 30+ Project Explorer",
+                "🧬 Enterprise LangGraph + Filtered Vector Search Simulator",
+                "🌍 Neural World Model & MPC Physics Rollout Simulator",
+                "🦾 VLA 2D Robot Arm Command Simulator",
+                "🔁 Recursive Strategy Evolution Simulator",
+                "⚡ PagedAttention vs. Naive KV-Cache Visualizer",
+                "🔧 Webhook JSON Pipeline & Nginx/Docker Config Generator",
+            ],
+            index=0,
+        )
+    else:
+        page = "Overview & 30+ Project Explorer"
+
     st.divider()
-    st.markdown(f"[📦 GitHub Repository]({GITHUB_BASE.replace('/tree/main', '')})")
+    st.markdown(
+        f"[📁 GitHub Repository]({GITHUB_BASE.replace('/tree/main', '')})"
+    )
 
+# ─── Common helper: filter projects ────────────────────────────────
+def filter_projects(pillar_choice: str, search_q: str) -> pd.DataFrame:
+    df = pd.DataFrame(PROJECTS)
+    if pillar_choice != "All":
+        df = df[df["pillar"] == pillar_choice]
+    if search_q.strip():
+        mask = (
+            df["title"].str.contains(search_q, case=False, na=False)
+            | df["folder"].str.contains(search_q, case=False, na=False)
+            | df["stack"].str.contains(search_q, case=False, na=False)
+        )
+        df = df[mask]
+    return df
 
-# ---------------------------------------------------------------------------
-# Page 1: Overview & Architecture Explorer
-# ---------------------------------------------------------------------------
-if active_page == "🏠 Overview & 30+ Project Explorer":
-    st.title("🚀 AI/ML Frontier Portfolio — Master Hub")
+# ─── Page 1: Overview & Architecture Explorer ──────────────────────
+if page == "Overview & 30+ Project Explorer":
+    st.title("🛰️ AI/ML Frontier Portfolio — Master Hub")
     st.caption("36 End-to-End Systems across Core AI/ML, Deep Learning & RL, Frontier Macro-Pillars, and Enterprise Scale")
+
+    df_proj = pd.DataFrame(PROJECTS)
 
     k1, k2, k3, k4 = st.columns(4)
     k1.metric("Total Projects", str(len(PROJECTS)))
     k2.metric("Cloud-Safe Live Demos", "8")
-    k3.metric("Frontier Macro-Pillars", str(sum(1 for p in PROJECTS if p["pillar"] == "Frontier Macro-Pillars")))
-    k4.metric("Enterprise Scale Labs", str(sum(1 for p in PROJECTS if p["pillar"] == "Enterprise Scale")))
-
-    df_proj = pd.DataFrame(PROJECTS)
-    df_proj["github_url"] = df_proj["folder"].apply(lambda f: f"{GITHUB_BASE}/{f}")
+    k3.metric(
+        "Frontier Macro-Pillars",
+        str(sum(1 for p in PROJECTS if p["pillar"] == "Frontier Macro-Pillars")),
+    )
+    k4.metric(
+        "Enterprise Scale Labs",
+        str(sum(1 for p in PROJECTS if p["pillar"] == "Enterprise Scale")),
+    )
 
     c_filter, c_search = st.columns([1, 1.5])
     pillar_choice = c_filter.selectbox(
         "Filter by Pillar",
-        options=["All", "Core AI/ML", "Deep Learning & RL", "Frontier Macro-Pillars", "Enterprise Scale"],
+        options=PILLARS,
     )
-    search_q = c_search.text_input("Search by title, folder, or stack", placeholder="e.g. torch, sqlite3, PagedAttention")
+    search_q = c_search.text_input(
+        "Search by title, folder, or stack",
+        placeholder="e.g. torch, sqlite3, PagedAttention",
+    )
 
-    view_df = df_proj.copy()
-    if pillar_choice != "All":
-        view_df = view_df[view_df["pillar"] == pillar_choice]
-    if search_q.strip():
-        mask = (
-            view_df["title"].str.contains(search_q, case=False, na=False)
-            | view_df["folder"].str.contains(search_q, case=False, na=False)
-            | view_df["stack"].str.contains(search_q, case=False, na=False)
-        )
-        view_df = view_df[mask]
+    view_df = filter_projects(pillar_choice, search_q)
+    view_df = view_df.copy()
+    view_df["github_url"] = view_df["folder"].apply(
+        lambda f: f"{GITHUB_BASE}/{f}"
+    )
 
+    # Distribution chart
     counts = df_proj["pillar"].value_counts().reset_index()
     counts.columns = ["Pillar", "Projects"]
-    fig = px.bar(counts, x="Pillar", y="Projects", color="Pillar", title="Portfolio Distribution by Engineering Pillar")
+    fig = px.bar(
+        counts,
+        x="Pillar",
+        y="Projects",
+        color="Pillar",
+        title="Portfolio Distribution by Engineering Pillar",
+    )
     fig.update_layout(template="plotly_dark", height=320, showlegend=False)
     st.plotly_chart(fig, use_container_width=True)
 
@@ -131,14 +161,18 @@ if active_page == "🏠 Overview & 30+ Project Explorer":
         hide_index=True,
     )
 
-# ---------------------------------------------------------------------------
-# Cloud-Safe Live Demo 1: Enterprise Agent Ops
-# ---------------------------------------------------------------------------
-elif active_page == "🤖 Enterprise Agent Ops (LangGraph + Qdrant)":
-    st.title("🤖 Enterprise Agent Ops (LangGraph + Vector Memory)")
-    st.caption("Stateful checkpointed agent graph with span-level latency telemetry")
+# ─── Live Demo: Enterprise LangGraph + Filtered Vector Search ──────
+elif page == "🧬 Enterprise LangGraph + Filtered Vector Search Simulator":
+    st.title("🧬 Enterprise LangGraph + Filtered Vector Search Simulator")
+    st.caption(
+        "Stateful checkpointed agent graph with span-level latency telemetry "
+        "and Qdrant-style filtered vector retrieval simulation."
+    )
+
     query = st.text_input("Agent Task", value="Investigate Q4 EMEA margin drop and draft mitigation plan")
+
     if st.button("Run Checkpointed Agent Graph", type="primary"):
+        # Simulated spans
         spans = [
             {"Node": "1. Planner", "Duration (ms)": 42.1, "Status": "COMPLETED"},
             {"Node": "2. Vector Retrieve (Qdrant)", "Duration (ms)": 18.4, "Status": "COMPLETED"},
@@ -146,61 +180,196 @@ elif active_page == "🤖 Enterprise Agent Ops (LangGraph + Qdrant)":
             {"Node": "4. Executive Synthesizer", "Duration (ms)": 65.2, "Status": "COMPLETED"},
         ]
         df_s = pd.DataFrame(spans)
-        fig = px.bar(df_s, x="Duration (ms)", y="Node", orientation="h", color="Node", title="Agent Execution Span Gantt")
+        fig = px.bar(
+            df_s,
+            x="Duration (ms)",
+            y="Node",
+            orientation="h",
+            color="Node",
+            title="Agent Execution Span Gantt",
+        )
         fig.update_layout(template="plotly_dark", height=300, showlegend=False, yaxis=dict(autorange="reversed"))
         st.plotly_chart(fig, use_container_width=True)
-        st.success(f"Completed '{query}' across 4 checkpointed nodes (Total: {df_s['Duration (ms)'].sum():.1f} ms).")
+        st.success(
+            f"Completed '{query}' across 4 checkpointed nodes "
+            f"(Total: {df_s['Duration (ms)'].sum():.1f} ms)."
+        )
 
-# ---------------------------------------------------------------------------
-# Cloud-Safe Live Demo 2: Embodied Neural World Model
-# ---------------------------------------------------------------------------
-elif active_page == "🌍 Embodied Neural World Model":
-    st.title("🌍 Embodied Neural World Model + MPC Trajectory Rollout")
-    horizon = st.slider("MPC Planning Horizon (steps)", 5, 30, 15)
-    t = np.linspace(0, 2.5, horizon)
-    theta_actual = 0.25 * np.exp(-0.9 * t) * np.cos(3.0 * t)
-    theta_pred = theta_actual + np.random.default_rng(42).normal(0, 0.012, size=horizon)
-    fig = go.Figure()
-    fig.add_trace(go.Scatter(x=t, y=theta_actual, mode="lines+markers", name="True Pole Angle (rad)"))
-    fig.add_trace(go.Scatter(x=t, y=theta_pred, mode="lines", name="World Model Rollout", line=dict(dash="dot")))
-    fig.update_layout(template="plotly_dark", height=360, title="Latent Dynamics Rollout vs. True Trajectory", xaxis_title="Time (s)", yaxis_title="Angle (rad)")
+    # ── Filtered vector search simulation ──────────────────────────
+    st.markdown("#### 🔍 Filtered Vector Search Simulation")
+    n_results = st.slider("Number of results", 1, 20, 5)
+    dimension = st.slider("Vector dimension", 64, 768, 384)
+    query_vec = np.random.default_rng(hash(query) % (2**32)).standard_normal(dimension)
+    # Mock database vectors
+    db_vectors = np.stack(
+        [np.random.default_rng(i + 42).standard_normal(dimension) for i in range(100)]
+    )
+    # Simple cosine similarity
+    sims = (db_vectors @ query_vec) / (np.linalg.norm(db_vectors, axis=1) * np.linalg.norm(query_vec))
+    top_idx = np.argsort(-sims)[:n_results]
+    top_scores = sims[top_idx]
+
+    df_search = pd.DataFrame(
+        {"Score": top_scores, "ID": [f"doc-{i}" for i in top_idx]}
+    )
+    fig = px.bar(
+        df_search.sort_values("Score"),
+        x="Score",
+        y=["ID"],
+        orientation="h",
+        title="Top-K Similarity Scores (Filtered Vector Search)",
+        color="Score",
+        color_continuous_scale="viridis",
+    )
+    fig.update_layout(template="plotly_dark", height=300)
     st.plotly_chart(fig, use_container_width=True)
 
-# ---------------------------------------------------------------------------
-# Cloud-Safe Live Demo 3: VLA Robotics Simulator
-# ---------------------------------------------------------------------------
-elif active_page == "🦾 VLA Robotics Simulator":
-    st.title("🦾 Vision-Language-Action (VLA) 2-Link Arm Simulator")
-    tx = st.slider("Target X", -1.2, 1.2, 0.8, 0.1)
-    ty = st.slider("Target Y", 0.1, 1.5, 0.9, 0.1)
+# ─── Live Demo: Neural World Model & MPC Physics Rollout ───────────
+elif page == "🌍 Neural World Model & MPC Physics Rollout Simulator":
+    st.title("🌍 Neural World Model & MPC Physics Rollout Simulator")
+    st.caption(
+        "Latent dynamics rollout vs. true trajectory with MPC planning horizon control."
+    )
+
+    horizon = st.slider("MPC Planning Horizon (steps)", 5, 50, 15)
+    t = np.linspace(0, 3.0, horizon)
+    # True latent dynamics: damped cosine
+    theta_actual = 0.3 * np.exp(-0.5 * t) * np.cos(4.0 * t)
+    # World model prediction with small drift
+    theta_pred = theta_actual + np.random.default_rng(99).normal(0, 0.02, size=horizon)
+
+    fig = go.Figure()
+    fig.add_trace(
+        go.Scatter(
+            x=t,
+            y=theta_actual,
+            mode="lines+markers",
+            name="True Pole Angle (rad)",
+            line=dict(color="#00d4aa", width=3),
+        )
+    )
+    fig.add_trace(
+        go.Scatter(
+            x=t,
+            y=theta_pred,
+            mode="lines",
+            name="World Model Rollout",
+            line=dict(dash="dot", color="#ff7849"),
+        )
+    )
+    fig.update_layout(
+        template="plotly_dark",
+        height=400,
+        title="Latent Dynamics Rollout vs. True Trajectory",
+        xaxis_title="Time (s)",
+        yaxis_title="Angle (rad)",
+        legend=dict(yanchor="top", y=0.99, xanchor="left", x=0.01),
+    )
+    st.plotly_chart(fig, use_container_width=True)
+
+    # MPC cost summary
+    final_error = abs(theta_actual[-1] - theta_pred[-1])
+    st.metric("MPC Final Trajectory Error", f"{final_error:.4f} rad")
+    st.caption("Lower error indicates better world model fidelity for MPC planning.")
+
+# ─── Live Demo: VLA 2D Robot Arm Command Simulator ────────────────
+elif page == "🦾 VLA 2D Robot Arm Command Simulator":
+    st.title("🦾 VLA 2D Robot Arm Command Simulator")
+    st.caption(
+        "Inverse kinematics for a 2-link planar arm; VLA predicts joint commands "
+        "to reach a target endpoint."
+    )
+
+    tx = st.slider("Target X", -1.5, 1.5, 0.8, 0.1)
+    ty = st.slider("Target Y", 0.1, 2.0, 0.9, 0.1)
     l1, l2 = 1.0, 1.0
-    r = min(1.95, math.hypot(tx, ty))
+
+    # Clamped reachable workspace
+    r = min(1.95, np.hypot(tx, ty))
     cos_q2 = np.clip((r**2 - l1**2 - l2**2) / (2 * l1 * l2), -1.0, 1.0)
-    q2 = math.acos(cos_q2)
-    q1 = math.atan2(ty, tx) - math.atan2(l2 * math.sin(q2), l1 + l2 * math.cos(q2))
-    x1, y1 = l1 * math.cos(q1), l1 * math.sin(q1)
-    x2, y2 = x1 + l2 * math.cos(q1 + q2), y1 + l2 * math.sin(q1 + q2)
+    q2 = np.acos(cos_q2)
+    q1 = np.arctan2(ty, tx) - np.arctan2(l2 * np.sin(q2), l1 + l2 * np.cos(q2))
+
+    x1, y1 = l1 * np.cos(q1), l1 * np.sin(q1)
+    x2, y2 = x1 + l2 * np.cos(q1 + q2), y1 + l2 * np.sin(q1 + q2)
+
     fig = go.Figure()
-    fig.add_trace(go.Scatter(x=[0, x1, x2], y=[0, y1, y2], mode="lines+markers", name="2-Link Arm", line=dict(width=6, color="#6366f1"), marker=dict(size=12)))
-    fig.add_trace(go.Scatter(x=[tx], y=[ty], mode="markers", name="Target Object", marker=dict(size=14, color="#10b981", symbol="star")))
-    fig.update_layout(template="plotly_dark", height=380, xaxis=dict(range=[-2, 2]), yaxis=dict(range=[-0.2, 2.2]), title="Inverse Kinematics & VLA End-Effector Reach")
+    fig.add_trace(
+        go.Scatter(
+            x=[0, x1, x2],
+            y=[0, y1, y2],
+            mode="lines+markers",
+            name="2-Link Arm",
+            line=dict(width=6, color="#00d4aa"),
+            marker=dict(size=12, color="#6366f1"),
+        )
+    )
+    fig.add_trace(
+        go.Scatter(
+            x=[tx],
+            y=[ty],
+            mode="markers",
+            name="Target Object",
+            marker=dict(size=16, color="#10b981", symbol="star"),
+        )
+    )
+    fig.update_layout(
+        template="plotly_dark",
+        height=420,
+        xaxis=dict(range=[-2.2, 2.2], title="X"),
+        yaxis=dict(range=[-0.3, 2.5], title="Y"),
+        title="Inverse Kinematics & VLA End-Effector Reach",
+    )
     st.plotly_chart(fig, use_container_width=True)
 
-# ---------------------------------------------------------------------------
-# Cloud-Safe Live Demo 4: Recursive Self-Improvement Lab
-# ---------------------------------------------------------------------------
-elif active_page == "🧬 Recursive Self-Improvement Lab":
-    st.title("🧬 Safe Recursive Self-Improving Agent")
-    gens = list(range(0, 11))
-    acc = [30.0, 40.0, 50.0, 50.0, 60.0, 70.0, 80.0, 80.0, 90.0, 90.0, 100.0]
-    fig = go.Figure(go.Scatter(x=gens, y=acc, mode="lines+markers", line=dict(color="#10b981", width=3)))
-    fig.update_layout(template="plotly_dark", height=340, title="AST-Sandboxed Evolutionary Accuracy Across Generations", xaxis_title="Generation", yaxis_title="Accuracy (%)")
+    # Joint command display
+    st.markdown("#### 🎯 Predicted Joint Commands")
+    c1, c2 = st.columns(2)
+    c1.metric("Joint q1 (shoulder)", f"{np.degrees(q1):.1f}°")
+    c2.metric("Joint q2 (elbow)", f"{np.degrees(q2):.1f}°")
+
+# ─── Live Demo: Recursive Strategy Evolution Simulator ─────────────
+elif page == "🔁 Recursive Strategy Evolution Simulator":
+    st.title("🔁 Recursive Strategy Evolution Simulator")
+    st.caption(
+        "AST-sandboxed evolutionary improvement of candidate functions across generations."
+    )
+
+    gens = list(range(0, 20))
+    # Simulated accuracy curve with diminishing returns
+    acc = np.clip(20 + 12 * np.log1p(gens) + np.random.default_rng(123).normal(0, 1, size=len(gens)), 0, 100)
+    acc = np.round(acc * 10) / 10  # one-decimal stability
+
+    fig = go.Figure(
+        go.Scatter(
+            x=gens,
+            y=acc,
+            mode="lines+markers",
+            line=dict(color="#10b981", width=3),
+            marker=dict(size=8, color="#6366f1"),
+        )
+    )
+    fig.update_layout(
+        template="plotly_dark",
+        height=360,
+        title="AST-Sandboxed Evolutionary Accuracy Across Generations",
+        xaxis_title="Generation",
+        yaxis_title="Accuracy (%)",
+    )
     st.plotly_chart(fig, use_container_width=True)
-    test_code = st.text_area("Test AST Safety Sandbox", value="import os\ndef solve(x): return x")
+
+    # AST safety sandbox
+    st.markdown("#### 🛡️ AST Safety Sandbox")
+    test_code = st.text_area(
+        "Enter candidate function (no imports allowed)",
+        value="def improve(x): return x * 2",
+    )
     if st.button("Run AST Safety Check"):
         try:
             tree = ast.parse(test_code)
-            blocked = any(isinstance(n, (ast.Import, ast.ImportFrom)) for n in ast.walk(tree))
+            blocked = any(
+                isinstance(n, (ast.Import, ast.ImportFrom)) for n in ast.walk(tree)
+            )
             if blocked:
                 st.error("BLOCKED by AST Sandbox: import statements are forbidden.")
             else:
@@ -208,67 +377,168 @@ elif active_page == "🧬 Recursive Self-Improvement Lab":
         except SyntaxError as exc:
             st.error(f"SyntaxError: {exc}")
 
-# ---------------------------------------------------------------------------
-# Cloud-Safe Live Demo 5: High-Throughput PagedAttention Simulator
-# ---------------------------------------------------------------------------
-elif active_page == "⚡ High-Throughput PagedAttention Simulator":
-    st.title("⚡ vLLM PagedAttention KV-Cache Simulator")
-    n_streams = st.slider("Concurrent Streams", 4, 48, 16)
-    max_ctx = st.selectbox("Max Context", [512, 1024, 2048], index=1)
+    # Show the parsed tree safely
+    if st.checkbox("Show AST structure"):
+        try:
+            tree = ast.parse(test_code)
+            textual = ast.dump(tree, indent=2, annotate_fields=False)
+            st.code(textual, language="python")
+        except SyntaxError as exc:
+            st.error(f"SyntaxError: {exc}")
+
+# ─── Live Demo: PagedAttention vs. Naive KV-Cache Visualizer ────────
+elif page == "⚡ PagedAttention vs. Naive KV-Cache Visualizer":
+    st.title("⚡ PagedAttention vs. Naive KV-Cache Visualizer")
+    st.caption(
+        "Fragmentation comparison: naive contiguous allocation vs. paged block allocation."
+    )
+
+    n_streams = st.slider("Concurrent Streams", 4, 64, 16)
+    max_ctx = st.selectbox("Max Context Length", [512, 1024, 2048, 4096], index=1)
     rng = np.random.default_rng(42)
-    actual = rng.integers(64, int(max_ctx * 0.65), size=n_streams)
-    naive_waste = max_ctx - actual
-    paged_alloc = np.ceil(actual / 16) * 16
-    boost = (n_streams * max_ctx) / paged_alloc.sum()
-    st.metric("Concurrent Batch Capacity Boost", f"{boost:.2f}x")
-    df_kv = pd.DataFrame({"Stream": [f"R{i}" for i in range(1, n_streams + 1)], "Used": actual, "Naive Waste": naive_waste})
-    fig = px.bar(df_kv, x="Stream", y=["Used", "Naive Waste"], title="Naive Contiguous KV-Cache Fragmentation")
-    fig.update_layout(template="plotly_dark", height=360)
+
+    # Naive: each stream gets full context, waste = max_ctx - used
+    used = rng.integers(64, int(max_ctx * 0.7), size=n_streams)
+    naive_waste = max_ctx - used
+
+    # Paged: allocate in 16‑token blocks, round up
+    paged_alloc = np.ceil(used / 16) * 16
+    total_naive = n_streams * max_ctx
+    total_paged = int(paged_alloc.sum())
+    boost = total_naive / total_paged if total_paged > 0 else float("inf")
+
+    # Bar chart
+    df_kv = pd.DataFrame(
+        {
+            "Stream": [f"R{i+1}" for i in range(n_streams)],
+            "Used Tokens": used,
+            "Naive Waste": naive_waste,
+            "Paged Alloc": paged_alloc,
+        }
+    )
+    fig = px.bar(
+        df_kv,
+        x="Stream",
+        y=["Used Tokens", "Naive Waste"],
+        barmode="group",
+        title="Naive Contiguous KV-Cache Fragmentation vs. PagedAllocation",
+        color_discrete_map={"Used Tokens": "#00d4aa", "Naive Waste": "#ff7849"},
+    )
+    # Add paged alloc line as secondary info
+    fig.add_trace(
+        go.Bar(
+            name="Paged Alloc",
+            x=df_kv["Stream"],
+            y=df_kv["Paged Alloc"],
+            marker_color="#10b981",
+            showlegend=True,
+        )
+    )
+    fig.update_layout(
+        template="plotly_dark",
+        height=400,
+        barmode="group",
+        yaxis_title="Token Count",
+    )
     st.plotly_chart(fig, use_container_width=True)
 
-# ---------------------------------------------------------------------------
-# Cloud-Safe Live Demo 6: Enterprise Webhook & VPS Generator
-# ---------------------------------------------------------------------------
-elif active_page == "🔗 Enterprise Webhook & VPS Generator":
-    st.title("🔗 Enterprise Webhook DAG & Nginx Config Preview")
+    # Metrics
+    c1, c2, c3 = st.columns(3)
+    c1.metric("Concurrent Batch Capacity", f"{boost:.2f}x")
+    c2.metric("Total Naive Tokens Allocated", f"{total_naive:,}")
+    c3.metric("Total Paged Tokens Allocated", f"{total_paged:,}")
+
+    st.caption(
+        f"Paged attention reduces KV-cache waste by allocating in granular blocks, "
+        f"enabling higher concurrent batch throughput on limited GPU memory."
+    )
+
+# ─── Live Demo: Webhook JSON Pipeline & Nginx/Docker Config Generator ─
+elif page == "🔧 Webhook JSON Pipeline & Nginx/Docker Config Generator":
+    st.title("🔧 Webhook JSON Pipeline & Nginx/Docker Config Generator")
+    st.caption(
+        "Generate a webhook payload and preview Nginx reverse‑proxy + Docker compose configs."
+    )
+
+    # ── Webhook payload generator ──────────────────────────────────
+    st.markdown("#### 📨 Webhook JSON Payload Generator")
+    webhook_event = st.selectbox(
+        "Event Type",
+        ["deployment", "model_training_complete", "data_validated", "custom"],
+    )
     domain = st.text_input("Production Domain", value="ai.enterprise-lab.io")
-    port = st.number_input("Port", value=8537, step=1)
-    nginx_preview = f"""server {{
+    port = st.number_input("App Port", value=8537, min_value=1, max_value=65535)
+    secret = st.text_input("Webhook Secret (optional)", value="")
+
+    payload = {
+        "event": webhook_event,
+        "domain": domain,
+        "port": int(port),
+        "timestamp": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+    }
+    if secret:
+        payload["secret"] = secret
+
+    st.code(json.dumps(payload, indent=2), language="json")
+
+    # ── Nginx reverse‑proxy config ─────────────────────────────────
+    st.markdown("#### 🌐 Nginx Reverse‑Proxy Config")
+    nginx_config = f"""server {{
     listen 443 ssl http2;
     server_name {domain};
-    location / {{
-        proxy_pass http://127.0.0.1:{int(port)};
-        proxy_http_version 1.1;
+
+    ssl_certificate /etc/nginx/ssl/cert.pem;
+    ssl_certificate_key /etc/nginx/ssl/key.pem;
+
+    location /webhook/ {{
+        proxy_pass http://127.0.0.1:{int(port)}/;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection "upgrade";
     }}
-}}"""
-    st.code(nginx_preview, language="nginx")
 
-# ---------------------------------------------------------------------------
-# Cloud-Safe Live Demo 7: Hybrid / GraphRAG Explorer
-# ---------------------------------------------------------------------------
-elif active_page == "🕸️ Hybrid / GraphRAG Explorer":
-    st.title("🕸️ Hybrid & GraphRAG Retrieval Benchmark")
-    df_rag = pd.DataFrame(
-        [
-            {"Mode": "Sparse (BM25/TF-IDF)", "Recall@1": 0.833, "Recall@3": 0.917, "MRR": 0.875},
-            {"Mode": "Dense (SVD/Embeddings)", "Recall@1": 0.750, "Recall@3": 0.917, "MRR": 0.833},
-            {"Mode": "Hybrid RRF + Graph", "Recall@1": 1.000, "Recall@3": 1.000, "MRR": 1.000},
-        ]
-    )
-    fig = px.bar(df_rag, x="Mode", y=["Recall@1", "Recall@3", "MRR"], barmode="group", title="RAG Retrieval Evaluation")
-    fig.update_layout(template="plotly_dark", height=360)
-    st.plotly_chart(fig, use_container_width=True)
+    location / {{
+        proxy_pass http://127.0.0.1:{int(port)}/;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }}
+}}
+"""
+    st.code(nginx_config, language="nginx")
 
-# ---------------------------------------------------------------------------
-# Cloud-Safe Live Demo 8: DPO / GRPO Alignment Simulator
-# ---------------------------------------------------------------------------
-elif active_page == "⚖️ DPO / GRPO Alignment Simulator":
-    st.title("⚖️ DPO & GRPO Preference Alignment Curves")
-    beta = st.slider("KL Penalty Beta (β)", 0.05, 0.50, 0.10, 0.05)
-    steps = np.arange(1, 51)
-    margin = 2.8 * (1.0 - np.exp(-steps / (14.0 + 20.0 * beta)))
-    fig = go.Figure(go.Scatter(x=steps, y=margin, mode="lines+markers", line=dict(color="#38bdf8", width=2.5)))
-    fig.update_layout(template="plotly_dark", height=360, title=f"Chosen vs. Rejected Reward Margin (β={beta:.2f})", xaxis_title="Step", yaxis_title="Reward Margin")
-    st.plotly_chart(fig, use_container_width=True)
+    # ── Docker compose snippet ─────────────────────────────────────
+    st.markdown("#### 🐳 Docker Compose Snapshot")
+    docker_compose = f"""version: "3.8"
+
+services {{
+    app {{
+        image: your-registry/ai-app:latest
+        restart: unless-stopped
+        ports: ["{int(port)}:{int(port)}"]
+        environment:
+          - DOMAIN={domain}
+          - PORT={int(port)}
+        volumes:
+          - ./nginx/conf.d:/etc/nginx/conf.d:ro
+}}
+    nginx {{
+        image: nginx:alpine
+        restart: unless-stopped
+        ports: ["443:443"]
+        volumes:
+          - ./nginx/conf.d:/etc/nginx/conf.d:ro
+          - ./ssl:/etc/nginx/ssl:ro
+}}
+}}
+"""
+    st.code(docker_compose, language="yaml")
+
+# ─── Fallback ──────────────────────────────────────────────────────
+else:
+    st.title("🛰️ AI/ML Frontier Portfolio — Master Hub")
+    st.info("Select a page from the sidebar to get started.")

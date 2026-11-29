@@ -1,12 +1,14 @@
 [theme]
 base = "dark"
-primaryColor = "#6366f1"
-backgroundColor = "#020617"
-secondaryBackgroundColor = "#0f172a"
-textColor = "#f8fafc"
+primaryColor = "#00d4aa"
+backgroundColor = "#0e1117"
+secondaryBackgroundColor = #1e2130
+textColor = #e6e6e6
 font = "sans serif"
 
 [server]
 headless = true
 enableCORS = false
 enableXsrfProtection = true
+port = 8538
+browserOffline = true
