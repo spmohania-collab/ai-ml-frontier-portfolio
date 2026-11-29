@@ -1,33 +1,12 @@
 services:
-  enterprise_webhook_app:
-    build:
-      context: ..
-      dockerfile: deploy_configs/Dockerfile
-    container_name: enterprise_webhook_deploy_lab
-    restart: unless-stopped
+  enterprise_app:
+    build: .
+    container_name: enterprise_ai_app
+    restart: always
     ports:
-      - "8537:8537"
-      - "8538:8538"
+      - "127.0.0.1:8537:8537"
     environment:
-      - UVICORN_WORKERS=4
-      - APP_DOMAIN=ai-ops.example.com
+      - WORKERS=4
+      - DOMAIN=ai.example.com
     volumes:
-      - ../webhook_automation.db:/app/webhook_automation.db
-    healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:8537/_stcore/health"]
-      interval: 30s
-      timeout: 5s
-      retries: 3
-
-  nginx_proxy:
-    image: nginx:1.27-alpine
-    container_name: enterprise_nginx_proxy
-    restart: unless-stopped
-    depends_on:
-      - enterprise_webhook_app
-    ports:
-      - "80:80"
-      - "443:443"
-    volumes:
-      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
-      - /etc/letsencrypt:/etc/letsencrypt:ro
+      - ./data:/app/data

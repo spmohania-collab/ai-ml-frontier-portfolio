@@ -1,0 +1,15 @@
+[Unit]
+Description=Enterprise AI Studio (ai.example.com)
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+WorkingDirectory=/opt/enterprise_ai_app
+ExecStart=/opt/enterprise_ai_app/.venv/bin/streamlit run app.py --server.port 8537 --server.headless true
+Restart=always
+RestartSec=5
+Environment=WORKERS=4
+
+[Install]
+WantedBy=multi-user.target

@@ -7,15 +7,12 @@ import random
 import threading
 import time
 
-from fastapi import FastAPI
 import numpy as np
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
-from pydantic import BaseModel
 import requests
 import streamlit as st
-import uvicorn
 
 st.set_page_config(
     page_title="High-Throughput LLM Serving & Load-Testing Lab",
@@ -29,30 +26,6 @@ FASTAPI_URL = f"http://127.0.0.1:{FASTAPI_PORT}"
 # ---------------------------------------------------------------------------
 # Embedded FastAPI Mock Inference Server (/v1/infer on port 8536)
 # ---------------------------------------------------------------------------
-infer_api = FastAPI(title="Mock vLLM /v1/infer Endpoint", version="1.0.0")
-
-
-class InferRequest(BaseModel):
-    prompt: str = "Explain PagedAttention in one sentence."
-    max_tokens: int = 48
-
-
-@infer_api.get("/health")
-def health() -> dict:
-    return {"status": "ok"}
-
-
-@infer_api.post("/v1/infer")
-async def infer(req: InferRequest) -> dict:
-    t0 = time.perf_counter()
-    await asyncio.sleep(random.uniform(0.015, 0.055))
-    return {
-        "model": "vllm-paged-attention-sim",
-        "output": f"Generated {req.max_tokens} tokens for: {req.prompt[:40]}",
-        "server_ms": round((time.perf_counter() - t0) * 1000.0, 2),
-    }
-
-
 def ensure_infer_server() -> None:
     try:
         if requests.get(f"{FASTAPI_URL}/health", timeout=0.4).status_code == 200:
@@ -60,8 +33,33 @@ def ensure_infer_server() -> None:
     except Exception:
         pass
 
+    import importlib
+    from pydantic import BaseModel
+    import uvicorn
+
+    FastAPI = getattr(importlib.import_module("fastapi"), "FastAPI")
+    api = FastAPI(title="Mock vLLM /v1/infer Endpoint", version="1.0.0")
+
+    class InferRequest(BaseModel):
+        prompt: str = "Explain PagedAttention in one sentence."
+        max_tokens: int = 48
+
+    @api.get("/health")
+    def health() -> dict:
+        return {"status": "ok"}
+
+    @api.post("/v1/infer")
+    async def infer(req: InferRequest) -> dict:
+        t0 = time.perf_counter()
+        await asyncio.sleep(random.uniform(0.015, 0.055))
+        return {
+            "model": "vllm-paged-attention-sim",
+            "output": f"Generated {req.max_tokens} tokens for: {req.prompt[:40]}",
+            "server_ms": round((time.perf_counter() - t0) * 1000.0, 2),
+        }
+
     def _serve() -> None:
-        uvicorn.run(infer_api, host="127.0.0.1", port=FASTAPI_PORT, log_level="warning")
+        uvicorn.run(api, host="127.0.0.1", port=FASTAPI_PORT, log_level="warning")
 
     threading.Thread(target=_serve, daemon=True).start()
     for _ in range(25):
