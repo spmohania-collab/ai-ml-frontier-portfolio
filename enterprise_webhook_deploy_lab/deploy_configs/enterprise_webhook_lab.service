@@ -1,0 +1,17 @@
+[Unit]
+Description=Enterprise Webhook Automation & Deployment Studio (ai-ops.example.com)
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/enterprise_webhook_deploy_lab
+Environment="UVICORN_WORKERS=4"
+ExecStart=/opt/enterprise_webhook_deploy_lab/.venv/bin/streamlit run app.py --server.port 8537 --server.address 127.0.0.1 --server.headless true
+Restart=always
+RestartSec=5
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target
