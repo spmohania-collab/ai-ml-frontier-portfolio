@@ -381,20 +381,22 @@ class WebhookPayload(BaseModel):
     message: str = ""
 
 
-api_app = FastAPI(title="Enterprise Webhook DAG Receiver", version="1.0.0")
+def create_webhook_api() -> FastAPI:
+    """Create the embedded FastAPI webhook receiver inside a factory to avoid ASGI auto-mount."""
+    fastapi_app = FastAPI(title="Enterprise Webhook DAG Receiver", version="1.0.0")
 
+    @fastapi_app.get("/health")
+    def health() -> dict[str, str]:
+        return {"status": "ok", "service": "enterprise_webhook_dag"}
 
-@api_app.get("/health")
-def health() -> dict[str, str]:
-    return {"status": "ok", "service": "enterprise_webhook_dag"}
+    @fastapi_app.post("/webhook/ingest")
+    def ingest_webhook(payload: WebhookPayload) -> dict[str, Any]:
+        try:
+            return run_dag_pipeline(payload.model_dump())
+        except Exception as exc:
+            raise HTTPException(status_code=500, detail=str(exc)) from exc
 
-
-@api_app.post("/webhook/ingest")
-def ingest_webhook(payload: WebhookPayload) -> dict[str, Any]:
-    try:
-        return run_dag_pipeline(payload.model_dump())
-    except Exception as exc:
-        raise HTTPException(status_code=500, detail=str(exc)) from exc
+    return fastapi_app
 
 
 def _port_open(port: int) -> bool:
@@ -411,7 +413,7 @@ def ensure_webhook_server() -> bool:
         return True
 
     def _serve() -> None:
-        uvicorn.run(api_app, host="127.0.0.1", port=WEBHOOK_API_PORT, log_level="warning")
+        uvicorn.run(create_webhook_api(), host="127.0.0.1", port=WEBHOOK_API_PORT, log_level="warning")
 
     thread = threading.Thread(target=_serve, daemon=True)
     thread.start()
