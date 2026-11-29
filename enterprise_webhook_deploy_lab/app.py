@@ -7,21 +7,18 @@ import json
 from pathlib import Path
 import re
 import shutil
-import socket
 import sqlite3
 import subprocess
-import threading
 import time
 from typing import Any
 import uuid
 
-from fastapi import FastAPI, HTTPException
 import pandas as pd
 import plotly.graph_objects as go
-from pydantic import BaseModel, Field
 import requests
 import streamlit as st
-import uvicorn
+
+from webhook_api import start_webhook_server
 
 # ---------------------------------------------------------------------------
 # Paths & Constants
@@ -371,57 +368,11 @@ def run_dag_pipeline(raw_payload: dict[str, Any]) -> dict[str, Any]:
 # ---------------------------------------------------------------------------
 # Embedded FastAPI Webhook Receiver
 # ---------------------------------------------------------------------------
-class WebhookPayload(BaseModel):
-    event_id: str | None = None
-    source: str = "api_webhook"
-    contact_name: str = "API User"
-    email: str = "user@example.com"
-    company: str = "Example Corp"
-    arr_estimate_usd: float = Field(default=0.0, ge=0.0)
-    message: str = ""
-
-
-def create_webhook_api() -> FastAPI:
-    """Create the embedded FastAPI webhook receiver inside a factory to avoid ASGI auto-mount."""
-    fastapi_app = FastAPI(title="Enterprise Webhook DAG Receiver", version="1.0.0")
-
-    @fastapi_app.get("/health")
-    def health() -> dict[str, str]:
-        return {"status": "ok", "service": "enterprise_webhook_dag"}
-
-    @fastapi_app.post("/webhook/ingest")
-    def ingest_webhook(payload: WebhookPayload) -> dict[str, Any]:
-        try:
-            return run_dag_pipeline(payload.model_dump())
-        except Exception as exc:
-            raise HTTPException(status_code=500, detail=str(exc)) from exc
-
-    return fastapi_app
-
-
-def _port_open(port: int) -> bool:
-    with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as sock:
-        sock.settimeout(0.3)
-        return sock.connect_ex(("127.0.0.1", port)) == 0
-
-
 @st.cache_resource
 def ensure_webhook_server() -> bool:
     """Start embedded FastAPI webhook server in a background daemon thread."""
     init_db()
-    if _port_open(WEBHOOK_API_PORT):
-        return True
-
-    def _serve() -> None:
-        uvicorn.run(create_webhook_api(), host="127.0.0.1", port=WEBHOOK_API_PORT, log_level="warning")
-
-    thread = threading.Thread(target=_serve, daemon=True)
-    thread.start()
-    for _ in range(25):
-        if _port_open(WEBHOOK_API_PORT):
-            return True
-        time.sleep(0.1)
-    return _port_open(WEBHOOK_API_PORT)
+    return start_webhook_server(WEBHOOK_API_PORT, run_dag_pipeline)
 
 
 # ---------------------------------------------------------------------------
